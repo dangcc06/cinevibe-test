@@ -1,0 +1,3242 @@
+{
+  "cwd": "G:\\cinema-management",
+  "pkg": {
+    "name": "cinema-management",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+      "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+      "dev:client": "node ./node_modules/umi/bin/umi.js dev --port 8000",
+      "dev:server": "node server/index.js",
+      "build": "node ./node_modules/umi/bin/umi.js build",
+      "postinstall": "node ./node_modules/umi/bin/umi.js setup",
+      "setup": "node ./node_modules/umi/bin/umi.js setup",
+      "start": "npm run dev"
+    },
+    "dependencies": {
+      "@umijs/plugins": "^4.4.4",
+      "@ant-design/icons": "^5.5.1",
+      "@reduxjs/toolkit": "^2.5.0",
+      "antd": "^5.22.5",
+      "axios": "^1.7.9",
+      "bcryptjs": "^2.4.3",
+      "jsonwebtoken": "^9.0.2",
+      "cors": "^2.8.5",
+      "dayjs": "^1.11.13",
+      "express": "^4.21.2",
+      "react": "^18.3.1",
+      "react-dom": "^18.3.1",
+      "react-redux": "^9.2.0",
+      "umi": "^4.4.4"
+    },
+    "devDependencies": {
+      "@types/react": "^18.3.12",
+      "@types/react-dom": "^18.3.1",
+      "concurrently": "^9.1.0",
+      "typescript": "^5.7.2",
+      "@types/bcryptjs": "^2.4.6",
+      "@types/jsonwebtoken": "^9.0.7"
+    }
+  },
+  "pkgPath": "G:\\cinema-management\\package.json",
+  "plugins": {
+    "./node_modules/@umijs/core/dist/service/servicePlugin": {
+      "cwd": "G:\\cinema-management",
+      "type": "preset",
+      "path": "G:/cinema-management/node_modules/@umijs/core/dist/service/servicePlugin.js",
+      "id": "./node_modules/@umijs/core/dist/service/servicePlugin",
+      "key": "servicePlugin",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "@umijs/preset-umi": {
+      "cwd": "G:\\cinema-management",
+      "type": "preset",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/index.js",
+      "id": "@umijs/preset-umi",
+      "key": "umi",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 30
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/registerMethods": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/registerMethods.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/registerMethods",
+      "key": "registerMethods",
+      "config": {},
+      "time": {
+        "hooks": {
+          "onStart": [
+            1
+          ]
+        },
+        "register": 7
+      },
+      "enableBy": "register"
+    },
+    "@umijs/did-you-know": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/did-you-know/dist/plugin.js",
+      "id": "@umijs/did-you-know",
+      "key": "umijsDidYouKnow",
+      "config": {},
+      "time": {
+        "hooks": {
+          "onStart": [
+            6
+          ]
+        },
+        "register": 5
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/404/404": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/404/404.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/404/404",
+      "key": "404",
+      "config": {},
+      "time": {
+        "hooks": {
+          "modifyRoutes": [
+            1
+          ]
+        },
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/aiDev/aiDev": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/aiDev/aiDev.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/aiDev/aiDev",
+      "key": "aiDev",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/appData/appData": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/appData/appData.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/appData/appData",
+      "key": "appData",
+      "config": {},
+      "time": {
+        "hooks": {
+          "modifyAppData": [
+            253
+          ]
+        },
+        "register": 48
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/appData/umiInfo": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/appData/umiInfo.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/appData/umiInfo",
+      "key": "umiInfo",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/check/check": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/check/check.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/check/check",
+      "key": "check",
+      "config": {},
+      "time": {
+        "hooks": {
+          "onCheckConfig": [
+            0
+          ],
+          "onCheck": [
+            1
+          ]
+        },
+        "register": 2
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/check/babel722": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/check/babel722.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/check/babel722",
+      "key": "babel722",
+      "config": {},
+      "time": {
+        "hooks": {
+          "onCheck": [
+            0
+          ]
+        },
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/codeSplitting/codeSplitting": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/codeSplitting/codeSplitting.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/codeSplitting/codeSplitting",
+      "key": "codeSplitting",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/configPlugins/configPlugins": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/configPlugins/configPlugins.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/configPlugins/configPlugins",
+      "key": "configPlugins",
+      "config": {},
+      "time": {
+        "hooks": {
+          "modifyConfig": [
+            0
+          ]
+        },
+        "register": 18
+      },
+      "enableBy": "register"
+    },
+    "virtual: config-title": {
+      "id": "virtual: config-title",
+      "key": "title",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-styles": {
+      "id": "virtual: config-styles",
+      "key": "styles",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-scripts": {
+      "id": "virtual: config-scripts",
+      "key": "scripts",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-routes": {
+      "id": "virtual: config-routes",
+      "key": "routes",
+      "config": {
+        "onChange": "regenerateTmpFiles"
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-routeLoader": {
+      "id": "virtual: config-routeLoader",
+      "key": "routeLoader",
+      "config": {
+        "default": {
+          "moduleType": "esm"
+        }
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-reactRouter5Compat": {
+      "id": "virtual: config-reactRouter5Compat",
+      "key": "reactRouter5Compat",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-presets": {
+      "id": "virtual: config-presets",
+      "key": "presets",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-plugins": {
+      "id": "virtual: config-plugins",
+      "key": "plugins",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-npmClient": {
+      "id": "virtual: config-npmClient",
+      "key": "npmClient",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-mountElementId": {
+      "id": "virtual: config-mountElementId",
+      "key": "mountElementId",
+      "config": {
+        "default": "root"
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-metas": {
+      "id": "virtual: config-metas",
+      "key": "metas",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-links": {
+      "id": "virtual: config-links",
+      "key": "links",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-historyWithQuery": {
+      "id": "virtual: config-historyWithQuery",
+      "key": "historyWithQuery",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-history": {
+      "id": "virtual: config-history",
+      "key": "history",
+      "config": {
+        "default": {
+          "type": "browser"
+        }
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-headScripts": {
+      "id": "virtual: config-headScripts",
+      "key": "headScripts",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-esbuildMinifyIIFE": {
+      "id": "virtual: config-esbuildMinifyIIFE",
+      "key": "esbuildMinifyIIFE",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-conventionRoutes": {
+      "id": "virtual: config-conventionRoutes",
+      "key": "conventionRoutes",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-conventionLayout": {
+      "id": "virtual: config-conventionLayout",
+      "key": "conventionLayout",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-base": {
+      "id": "virtual: config-base",
+      "key": "base",
+      "config": {
+        "default": "/"
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-analyze": {
+      "id": "virtual: config-analyze",
+      "key": "analyze",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-writeToDisk": {
+      "id": "virtual: config-writeToDisk",
+      "key": "writeToDisk",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-transformRuntime": {
+      "id": "virtual: config-transformRuntime",
+      "key": "transformRuntime",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-theme": {
+      "id": "virtual: config-theme",
+      "key": "theme",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-targets": {
+      "id": "virtual: config-targets",
+      "key": "targets",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-svgr": {
+      "id": "virtual: config-svgr",
+      "key": "svgr",
+      "config": {
+        "default": {}
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-svgo": {
+      "id": "virtual: config-svgo",
+      "key": "svgo",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-stylusLoader": {
+      "id": "virtual: config-stylusLoader",
+      "key": "stylusLoader",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-styleLoader": {
+      "id": "virtual: config-styleLoader",
+      "key": "styleLoader",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-srcTranspilerOptions": {
+      "id": "virtual: config-srcTranspilerOptions",
+      "key": "srcTranspilerOptions",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-srcTranspiler": {
+      "id": "virtual: config-srcTranspiler",
+      "key": "srcTranspiler",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-sassLoader": {
+      "id": "virtual: config-sassLoader",
+      "key": "sassLoader",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-runtimePublicPath": {
+      "id": "virtual: config-runtimePublicPath",
+      "key": "runtimePublicPath",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-purgeCSS": {
+      "id": "virtual: config-purgeCSS",
+      "key": "purgeCSS",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-publicPath": {
+      "id": "virtual: config-publicPath",
+      "key": "publicPath",
+      "config": {
+        "default": "/"
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-proxy": {
+      "id": "virtual: config-proxy",
+      "key": "proxy",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-postcssLoader": {
+      "id": "virtual: config-postcssLoader",
+      "key": "postcssLoader",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-outputPath": {
+      "id": "virtual: config-outputPath",
+      "key": "outputPath",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-normalCSSLoaderModules": {
+      "id": "virtual: config-normalCSSLoaderModules",
+      "key": "normalCSSLoaderModules",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-mfsu": {
+      "id": "virtual: config-mfsu",
+      "key": "mfsu",
+      "config": {
+        "default": {
+          "strategy": "eager"
+        }
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-mdx": {
+      "id": "virtual: config-mdx",
+      "key": "mdx",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-manifest": {
+      "id": "virtual: config-manifest",
+      "key": "manifest",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-lessLoader": {
+      "id": "virtual: config-lessLoader",
+      "key": "lessLoader",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-jsMinifierOptions": {
+      "id": "virtual: config-jsMinifierOptions",
+      "key": "jsMinifierOptions",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-jsMinifier": {
+      "id": "virtual: config-jsMinifier",
+      "key": "jsMinifier",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-inlineLimit": {
+      "id": "virtual: config-inlineLimit",
+      "key": "inlineLimit",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-ignoreMomentLocale": {
+      "id": "virtual: config-ignoreMomentLocale",
+      "key": "ignoreMomentLocale",
+      "config": {
+        "default": true
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-https": {
+      "id": "virtual: config-https",
+      "key": "https",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-hash": {
+      "id": "virtual: config-hash",
+      "key": "hash",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-forkTSChecker": {
+      "id": "virtual: config-forkTSChecker",
+      "key": "forkTSChecker",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-fastRefresh": {
+      "id": "virtual: config-fastRefresh",
+      "key": "fastRefresh",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-extraPostCSSPlugins": {
+      "id": "virtual: config-extraPostCSSPlugins",
+      "key": "extraPostCSSPlugins",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-extraBabelPresets": {
+      "id": "virtual: config-extraBabelPresets",
+      "key": "extraBabelPresets",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-extraBabelPlugins": {
+      "id": "virtual: config-extraBabelPlugins",
+      "key": "extraBabelPlugins",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-extraBabelIncludes": {
+      "id": "virtual: config-extraBabelIncludes",
+      "key": "extraBabelIncludes",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-externals": {
+      "id": "virtual: config-externals",
+      "key": "externals",
+      "config": {
+        "default": {}
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-esm": {
+      "id": "virtual: config-esm",
+      "key": "esm",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-devtool": {
+      "id": "virtual: config-devtool",
+      "key": "devtool",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-depTranspiler": {
+      "id": "virtual: config-depTranspiler",
+      "key": "depTranspiler",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-define": {
+      "id": "virtual: config-define",
+      "key": "define",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-deadCode": {
+      "id": "virtual: config-deadCode",
+      "key": "deadCode",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-cssPublicPath": {
+      "id": "virtual: config-cssPublicPath",
+      "key": "cssPublicPath",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-cssMinifierOptions": {
+      "id": "virtual: config-cssMinifierOptions",
+      "key": "cssMinifierOptions",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-cssMinifier": {
+      "id": "virtual: config-cssMinifier",
+      "key": "cssMinifier",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-cssLoaderModules": {
+      "id": "virtual: config-cssLoaderModules",
+      "key": "cssLoaderModules",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-cssLoader": {
+      "id": "virtual: config-cssLoader",
+      "key": "cssLoader",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-copy": {
+      "id": "virtual: config-copy",
+      "key": "copy",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-checkDepCssModules": {
+      "id": "virtual: config-checkDepCssModules",
+      "key": "checkDepCssModules",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-chainWebpack": {
+      "id": "virtual: config-chainWebpack",
+      "key": "chainWebpack",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-cacheDirectoryPath": {
+      "id": "virtual: config-cacheDirectoryPath",
+      "key": "cacheDirectoryPath",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-babelLoaderCustomize": {
+      "id": "virtual: config-babelLoaderCustomize",
+      "key": "babelLoaderCustomize",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-autoprefixer": {
+      "id": "virtual: config-autoprefixer",
+      "key": "autoprefixer",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-autoCSSModules": {
+      "id": "virtual: config-autoCSSModules",
+      "key": "autoCSSModules",
+      "config": {
+        "default": true
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-alias": {
+      "id": "virtual: config-alias",
+      "key": "alias",
+      "config": {
+        "default": {
+          "umi": "@@/exports",
+          "react": "G:\\cinema-management\\node_modules\\react",
+          "react-dom": "G:\\cinema-management\\node_modules\\react-dom",
+          "react-router": "G:\\cinema-management\\node_modules\\react-router",
+          "react-router-dom": "G:\\cinema-management\\node_modules\\react-router-dom"
+        }
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/crossorigin/crossorigin": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/crossorigin/crossorigin.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/crossorigin/crossorigin",
+      "key": "crossorigin",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/depsOnDemand/depsOnDemand": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/depsOnDemand/depsOnDemand.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/depsOnDemand/depsOnDemand",
+      "key": "depsOnDemand",
+      "config": {},
+      "time": {
+        "hooks": {
+          "onStart": [
+            1
+          ]
+        },
+        "register": 2
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/devTool/devTool": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/devTool/devTool.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/devTool/devTool",
+      "key": "devTool",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/esbuildHelperChecker/esbuildHelperChecker": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/esbuildHelperChecker/esbuildHelperChecker.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/esbuildHelperChecker/esbuildHelperChecker",
+      "key": "esbuildHelperChecker",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 179
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/esmi/esmi": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/esmi/esmi.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/esmi/esmi",
+      "key": "esmi",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 89
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/exportStatic/exportStatic": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/exportStatic/exportStatic.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/exportStatic/exportStatic",
+      "key": "exportStatic",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 35
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/favicons/favicons": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/favicons/favicons.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/favicons/favicons",
+      "key": "favicons",
+      "config": {},
+      "time": {
+        "hooks": {
+          "modifyAppData": [
+            1
+          ]
+        },
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/helmet/helmet": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/helmet/helmet.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/helmet/helmet",
+      "key": "helmet",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 3
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/icons/icons": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/icons/icons.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/icons/icons",
+      "key": "icons",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 6
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/mock/mock": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/mock/mock.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/mock/mock",
+      "key": "mock",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 66
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/mpa/mpa": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/mpa/mpa.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/mpa/mpa",
+      "key": "mpa",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 3
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/okam/okam": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/okam/okam.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/okam/okam",
+      "key": "okam",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/overrides/overrides": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/overrides/overrides.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/overrides/overrides",
+      "key": "overrides",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/phantomDependency/phantomDependency": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/phantomDependency/phantomDependency.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/phantomDependency/phantomDependency",
+      "key": "phantomDependency",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/polyfill/polyfill": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/polyfill/polyfill.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/polyfill/polyfill",
+      "key": "polyfill",
+      "config": {},
+      "time": {
+        "hooks": {
+          "modifyConfig": [
+            1
+          ]
+        },
+        "register": 5
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/polyfill/publicPathPolyfill": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/polyfill/publicPathPolyfill.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/polyfill/publicPathPolyfill",
+      "key": "publicPathPolyfill",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/prepare/prepare": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/prepare/prepare.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/prepare/prepare",
+      "key": "prepare",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 4
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/routePrefetch/routePrefetch": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/routePrefetch/routePrefetch.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/routePrefetch/routePrefetch",
+      "key": "routePrefetch",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/stagewise/stagewise": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/stagewise/stagewise.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/stagewise/stagewise",
+      "key": "stagewise",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/terminal/terminal": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/terminal/terminal.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/terminal/terminal",
+      "key": "terminal",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/tmpFiles/tmpFiles": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/tmpFiles/tmpFiles.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/tmpFiles/tmpFiles",
+      "key": "tmpFiles",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 12
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/clientLoader/clientLoader": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/clientLoader/clientLoader.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/clientLoader/clientLoader",
+      "key": "clientLoader",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 4
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/routeProps/routeProps": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/routeProps/routeProps.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/routeProps/routeProps",
+      "key": "routeProps",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/ssr/ssr": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/ssr/ssr.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/ssr/ssr",
+      "key": "ssr",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 7
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/tmpFiles/configTypes": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/tmpFiles/configTypes.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/tmpFiles/configTypes",
+      "key": "configTypes",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 6
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/transform/transform": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/transform/transform.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/transform/transform",
+      "key": "transform",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 7
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/lowImport/lowImport": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/lowImport/lowImport.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/lowImport/lowImport",
+      "key": "lowImport",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 8
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/vite/vite": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/vite/vite.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/vite/vite",
+      "key": "vite",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/apiRoute/apiRoute": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/apiRoute/apiRoute.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/apiRoute/apiRoute",
+      "key": "apiRoute",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 14
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/monorepo/redirect": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/monorepo/redirect.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/monorepo/redirect",
+      "key": "monorepoRedirect",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 43
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/test/test": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/test/test.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/test/test",
+      "key": "test",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 4
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/clickToComponent/clickToComponent": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/clickToComponent/clickToComponent.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/clickToComponent/clickToComponent",
+      "key": "clickToComponent",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/legacy/legacy": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/legacy/legacy.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/legacy/legacy",
+      "key": "legacy",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 3
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/classPropertiesLoose/classPropertiesLoose": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/classPropertiesLoose/classPropertiesLoose.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/classPropertiesLoose/classPropertiesLoose",
+      "key": "classPropertiesLoose",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/webpack/webpack": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/webpack/webpack.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/webpack/webpack",
+      "key": "preset-umi:webpack",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/swc/swc": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/swc/swc.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/swc/swc",
+      "key": "swc",
+      "config": {},
+      "time": {
+        "hooks": {
+          "addOnDemandDeps": [
+            0
+          ]
+        },
+        "register": 0
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/ui/ui": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/ui/ui.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/ui/ui",
+      "key": "ui",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 7
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/mako/mako": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/mako/mako.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/mako/mako",
+      "key": "mako",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/utoopack/utoopack": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/utoopack/utoopack.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/utoopack/utoopack",
+      "key": "utoopack",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 3
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/hmrGuardian/hmrGuardian": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/hmrGuardian/hmrGuardian.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/hmrGuardian/hmrGuardian",
+      "key": "hmrGuardian",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 22
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/routePreloadOnLoad/routePreloadOnLoad": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/routePreloadOnLoad/routePreloadOnLoad.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/routePreloadOnLoad/routePreloadOnLoad",
+      "key": "routePreloadOnLoad",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 66
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/forget/forget": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/forget/forget.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/forget/forget",
+      "key": "forget",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 4
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/bundler/bundler": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/features/bundler/bundler.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/bundler/bundler",
+      "key": "preset-umi:bundler",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 5
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/build": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/build.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/build",
+      "key": "build",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 12
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/config/config": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/config/config.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/config/config",
+      "key": "config",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 98
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/dev/dev": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/dev/dev.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/dev/dev",
+      "key": "dev",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 96
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/help": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/help.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/help",
+      "key": "help",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/lint": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/lint.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/lint",
+      "key": "lint",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/setup": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/setup.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/setup",
+      "key": "setup",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/deadcode": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/deadcode.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/deadcode",
+      "key": "deadcode",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/version": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/version.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/version",
+      "key": "version",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/generators/page": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/generators/page.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/page",
+      "key": "generator:page",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 6
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/generators/prettier": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/generators/prettier.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/prettier",
+      "key": "generator:prettier",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/generators/tsconfig": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/generators/tsconfig.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/tsconfig",
+      "key": "generator:tsconfig",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/generators/jest": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/generators/jest.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/jest",
+      "key": "generator:jest",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/generators/tailwindcss": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/generators/tailwindcss.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/tailwindcss",
+      "key": "generator:tailwindcss",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 3
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/generators/dva": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/generators/dva.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/dva",
+      "key": "generator:dva",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/generators/component": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/generators/component.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/component",
+      "key": "generator:component",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/generators/mock": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/generators/mock.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/mock",
+      "key": "generator:mock",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/generators/cypress": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/generators/cypress.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/cypress",
+      "key": "generator:cypress",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/generators/api": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/generators/api.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/api",
+      "key": "generator:api",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/generators/precommit": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/generators/precommit.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/precommit",
+      "key": "generator:precommit",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/plugin": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/plugin.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/plugin",
+      "key": "command:plugin",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/verify-commit": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/verify-commit.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/verify-commit",
+      "key": "verifyCommit",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/preview": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/preview.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/preview",
+      "key": "preview",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 57
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/mfsu/mfsu": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/preset-umi/dist/commands/mfsu/mfsu.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/mfsu/mfsu",
+      "key": "mfsu-cli",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "register"
+    },
+    "@umijs/plugin-run": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/plugin-run/dist/index.js",
+      "id": "@umijs/plugin-run",
+      "key": "run",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 7
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/core/dist/service/generatePlugin": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/core/dist/service/generatePlugin.js",
+      "id": "./node_modules/@umijs/core/dist/service/generatePlugin",
+      "key": "generatePlugin",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/plugins/dist/antd": {
+      "cwd": "G:\\cinema-management",
+      "type": "plugin",
+      "path": "G:/cinema-management/node_modules/@umijs/plugins/dist/antd.js",
+      "id": "./node_modules/@umijs/plugins/dist/antd",
+      "key": "antd",
+      "config": {},
+      "time": {
+        "hooks": {
+          "modifyConfig": [
+            4
+          ],
+          "modifyAppData": [
+            0
+          ],
+          "onCheck": [
+            0
+          ]
+        },
+        "register": 21
+      }
+    }
+  },
+  "presets": [],
+  "name": "build",
+  "args": {
+    "_": []
+  },
+  "userConfig": {
+    "npmClient": "npm",
+    "plugins": [
+      "@umijs/plugins/dist/antd"
+    ],
+    "antd": {},
+    "routes": [
+      {
+        "path": "/login",
+        "layout": false,
+        "component": "@/pages/Login"
+      },
+      {
+        "path": "/register",
+        "layout": false,
+        "component": "@/pages/Register"
+      },
+      {
+        "path": "/",
+        "wrappers": [
+          "@/wrappers/Auth"
+        ],
+        "routes": [
+          {
+            "path": "/",
+            "component": "@/layouts/BasicLayout",
+            "routes": [
+              {
+                "path": "/",
+                "redirect": "/scheduling"
+              },
+              {
+                "path": "/scheduling",
+                "name": "Lên lịch chiếu",
+                "component": "@/pages/Scheduling"
+              },
+              {
+                "path": "/tickets",
+                "name": "Bán vé",
+                "component": "@/pages/TicketSales"
+              },
+              {
+                "path": "/concessions",
+                "name": "Bán đồ ăn",
+                "component": "@/pages/Concessions"
+              },
+              {
+                "path": "/stats",
+                "name": "Thống kê doanh thu",
+                "component": "@/pages/RevenueStats"
+              },
+              {
+                "path": "/admin/cinemas",
+                "name": "Quản lý rạp",
+                "component": "@/pages/AdminCinemas"
+              },
+              {
+                "path": "/admin/movies",
+                "name": "Quản lý phim",
+                "component": "@/pages/AdminMovies"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "proxy": {
+      "/api": {
+        "target": "http://127.0.0.1:3840",
+        "changeOrigin": true
+      }
+    }
+  },
+  "mainConfigFile": "G:\\cinema-management\\.umirc.ts",
+  "config": {
+    "routeLoader": {
+      "moduleType": "esm"
+    },
+    "mountElementId": "root",
+    "history": {
+      "type": "browser"
+    },
+    "base": "/",
+    "svgr": {},
+    "publicPath": "/",
+    "mfsu": {
+      "strategy": "eager"
+    },
+    "ignoreMomentLocale": true,
+    "externals": {},
+    "autoCSSModules": true,
+    "alias": {
+      "umi": "@@/exports",
+      "react": "G:\\cinema-management\\node_modules\\react",
+      "react-dom": "G:\\cinema-management\\node_modules\\react-dom",
+      "react-router": "G:\\cinema-management\\node_modules\\react-router",
+      "react-router-dom": "G:\\cinema-management\\node_modules\\react-router-dom",
+      "@": "G:/cinema-management/src",
+      "@@": "G:/cinema-management/src/.umi-production",
+      "regenerator-runtime": "G:\\cinema-management\\node_modules\\regenerator-runtime",
+      "antd": "G:\\cinema-management\\node_modules\\antd"
+    },
+    "npmClient": "npm",
+    "plugins": [
+      "@umijs/plugins/dist/antd"
+    ],
+    "antd": {},
+    "routes": [
+      {
+        "path": "/login",
+        "layout": false,
+        "component": "@/pages/Login"
+      },
+      {
+        "path": "/register",
+        "layout": false,
+        "component": "@/pages/Register"
+      },
+      {
+        "path": "/",
+        "wrappers": [
+          "@/wrappers/Auth"
+        ],
+        "routes": [
+          {
+            "path": "/",
+            "component": "@/layouts/BasicLayout",
+            "routes": [
+              {
+                "path": "/",
+                "redirect": "/scheduling"
+              },
+              {
+                "path": "/scheduling",
+                "name": "Lên lịch chiếu",
+                "component": "@/pages/Scheduling"
+              },
+              {
+                "path": "/tickets",
+                "name": "Bán vé",
+                "component": "@/pages/TicketSales"
+              },
+              {
+                "path": "/concessions",
+                "name": "Bán đồ ăn",
+                "component": "@/pages/Concessions"
+              },
+              {
+                "path": "/stats",
+                "name": "Thống kê doanh thu",
+                "component": "@/pages/RevenueStats"
+              },
+              {
+                "path": "/admin/cinemas",
+                "name": "Quản lý rạp",
+                "component": "@/pages/AdminCinemas"
+              },
+              {
+                "path": "/admin/movies",
+                "name": "Quản lý phim",
+                "component": "@/pages/AdminMovies"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "proxy": {
+      "/api": {
+        "target": "http://127.0.0.1:3840",
+        "changeOrigin": true
+      }
+    },
+    "targets": {
+      "chrome": 80
+    },
+    "theme": {
+      "blue-base": "#1890ff",
+      "blue-1": "#e6f7ff",
+      "blue-2": "#bae7ff",
+      "blue-3": "#91d5ff",
+      "blue-4": "#69c0ff",
+      "blue-5": "#40a9ff",
+      "blue-6": "#1890ff",
+      "blue-7": "#096dd9",
+      "blue-8": "#0050b3",
+      "blue-9": "#003a8c",
+      "blue-10": "#002766",
+      "purple-base": "#722ed1",
+      "purple-1": "#f9f0ff",
+      "purple-2": "#efdbff",
+      "purple-3": "#d3adf7",
+      "purple-4": "#b37feb",
+      "purple-5": "#9254de",
+      "purple-6": "#722ed1",
+      "purple-7": "#531dab",
+      "purple-8": "#391085",
+      "purple-9": "#22075e",
+      "purple-10": "#120338",
+      "cyan-base": "#13c2c2",
+      "cyan-1": "#e6fffb",
+      "cyan-2": "#b5f5ec",
+      "cyan-3": "#87e8de",
+      "cyan-4": "#5cdbd3",
+      "cyan-5": "#36cfc9",
+      "cyan-6": "#13c2c2",
+      "cyan-7": "#08979c",
+      "cyan-8": "#006d75",
+      "cyan-9": "#00474f",
+      "cyan-10": "#002329",
+      "green-base": "#52c41a",
+      "green-1": "#f6ffed",
+      "green-2": "#d9f7be",
+      "green-3": "#b7eb8f",
+      "green-4": "#95de64",
+      "green-5": "#73d13d",
+      "green-6": "#52c41a",
+      "green-7": "#389e0d",
+      "green-8": "#237804",
+      "green-9": "#135200",
+      "green-10": "#092b00",
+      "magenta-base": "#eb2f96",
+      "magenta-1": "#fff0f6",
+      "magenta-2": "#ffd6e7",
+      "magenta-3": "#ffadd2",
+      "magenta-4": "#ff85c0",
+      "magenta-5": "#f759ab",
+      "magenta-6": "#eb2f96",
+      "magenta-7": "#c41d7f",
+      "magenta-8": "#9e1068",
+      "magenta-9": "#780650",
+      "magenta-10": "#520339",
+      "pink-base": "#eb2f96",
+      "pink-1": "#fff0f6",
+      "pink-2": "#ffd6e7",
+      "pink-3": "#ffadd2",
+      "pink-4": "#ff85c0",
+      "pink-5": "#f759ab",
+      "pink-6": "#eb2f96",
+      "pink-7": "#c41d7f",
+      "pink-8": "#9e1068",
+      "pink-9": "#780650",
+      "pink-10": "#520339",
+      "red-base": "#f5222d",
+      "red-1": "#fff1f0",
+      "red-2": "#ffccc7",
+      "red-3": "#ffa39e",
+      "red-4": "#ff7875",
+      "red-5": "#ff4d4f",
+      "red-6": "#f5222d",
+      "red-7": "#cf1322",
+      "red-8": "#a8071a",
+      "red-9": "#820014",
+      "red-10": "#5c0011",
+      "orange-base": "#fa8c16",
+      "orange-1": "#fff7e6",
+      "orange-2": "#ffe7ba",
+      "orange-3": "#ffd591",
+      "orange-4": "#ffc069",
+      "orange-5": "#ffa940",
+      "orange-6": "#fa8c16",
+      "orange-7": "#d46b08",
+      "orange-8": "#ad4e00",
+      "orange-9": "#873800",
+      "orange-10": "#612500",
+      "yellow-base": "#fadb14",
+      "yellow-1": "#feffe6",
+      "yellow-2": "#ffffb8",
+      "yellow-3": "#fffb8f",
+      "yellow-4": "#fff566",
+      "yellow-5": "#ffec3d",
+      "yellow-6": "#fadb14",
+      "yellow-7": "#d4b106",
+      "yellow-8": "#ad8b00",
+      "yellow-9": "#876800",
+      "yellow-10": "#614700",
+      "volcano-base": "#fa541c",
+      "volcano-1": "#fff2e8",
+      "volcano-2": "#ffd8bf",
+      "volcano-3": "#ffbb96",
+      "volcano-4": "#ff9c6e",
+      "volcano-5": "#ff7a45",
+      "volcano-6": "#fa541c",
+      "volcano-7": "#d4380d",
+      "volcano-8": "#ad2102",
+      "volcano-9": "#871400",
+      "volcano-10": "#610b00",
+      "geekblue-base": "#2f54eb",
+      "geekblue-1": "#f0f5ff",
+      "geekblue-2": "#d6e4ff",
+      "geekblue-3": "#adc6ff",
+      "geekblue-4": "#85a5ff",
+      "geekblue-5": "#597ef7",
+      "geekblue-6": "#2f54eb",
+      "geekblue-7": "#1d39c4",
+      "geekblue-8": "#10239e",
+      "geekblue-9": "#061178",
+      "geekblue-10": "#030852",
+      "lime-base": "#a0d911",
+      "lime-1": "#fcffe6",
+      "lime-2": "#f4ffb8",
+      "lime-3": "#eaff8f",
+      "lime-4": "#d3f261",
+      "lime-5": "#bae637",
+      "lime-6": "#a0d911",
+      "lime-7": "#7cb305",
+      "lime-8": "#5b8c00",
+      "lime-9": "#3f6600",
+      "lime-10": "#254000",
+      "gold-base": "#faad14",
+      "gold-1": "#fffbe6",
+      "gold-2": "#fff1b8",
+      "gold-3": "#ffe58f",
+      "gold-4": "#ffd666",
+      "gold-5": "#ffc53d",
+      "gold-6": "#faad14",
+      "gold-7": "#d48806",
+      "gold-8": "#ad6800",
+      "gold-9": "#874d00",
+      "gold-10": "#613400",
+      "preset-colors": "pink, magenta, red, volcano, orange, yellow, gold, cyan, lime, green, blue, geekblue,",
+      "theme": "default",
+      "ant-prefix": "ant",
+      "html-selector": "html",
+      "primary-color": "#1890ff",
+      "primary-color-hover": "#40a9ff",
+      "primary-color-active": "#096dd9",
+      "primary-color-outline": "rgba(24, 144, 255, 0.2)",
+      "processing-color": "#1890ff",
+      "info-color": "#1890ff",
+      "info-color-deprecated-bg": "#e6f7ff",
+      "info-color-deprecated-border": "#91d5ff",
+      "success-color": "#52c41a",
+      "success-color-hover": "#73d13d",
+      "success-color-active": "#389e0d",
+      "success-color-outline": "rgba(82, 196, 26, 0.2)",
+      "success-color-deprecated-bg": "#f6ffed",
+      "success-color-deprecated-border": "#b7eb8f",
+      "warning-color": "#faad14",
+      "warning-color-hover": "#ffc53d",
+      "warning-color-active": "#d48806",
+      "warning-color-outline": "rgba(250, 173, 20, 0.2)",
+      "warning-color-deprecated-bg": "#fffbe6",
+      "warning-color-deprecated-border": "#ffe58f",
+      "error-color": "#ff4d4f",
+      "error-color-hover": "#ff7875",
+      "error-color-active": "#d9363e",
+      "error-color-outline": "rgba(255, 77, 79, 0.2)",
+      "error-color-deprecated-bg": "#fff2f0",
+      "error-color-deprecated-border": "#ffccc7",
+      "highlight-color": "#ff4d4f",
+      "normal-color": "#d9d9d9",
+      "white": "#fff",
+      "black": "#000",
+      "primary-1": "#e6f7ff",
+      "primary-2": "#bae7ff",
+      "primary-3": "#91d5ff",
+      "primary-4": "#69c0ff",
+      "primary-5": "#40a9ff",
+      "primary-6": "#1890ff",
+      "primary-7": "#096dd9",
+      "primary-8": "#0050b3",
+      "primary-9": "#003a8c",
+      "primary-10": "#002766",
+      "component-background": "#fff",
+      "popover-background": "#fff",
+      "popover-customize-border-color": "#f0f0f0",
+      "font-family": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'",
+      "code-family": "'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace",
+      "text-color": "rgba(0, 0, 0, 0.85)",
+      "text-color-secondary": "rgba(0, 0, 0, 0.45)",
+      "text-color-inverse": "#fff",
+      "icon-color": "inherit",
+      "icon-color-hover": "rgba(0, 0, 0, 0.75)",
+      "heading-color": "rgba(0, 0, 0, 0.85)",
+      "text-color-dark": "rgba(255, 255, 255, 0.85)",
+      "text-color-secondary-dark": "rgba(255, 255, 255, 0.65)",
+      "text-selection-bg": "#1890ff",
+      "font-variant-base": "tabular-nums",
+      "font-feature-settings-base": "tnum",
+      "font-size-base": "14px",
+      "font-size-lg": "16px",
+      "font-size-sm": "12px",
+      "heading-1-size": "38px",
+      "heading-2-size": "30px",
+      "heading-3-size": "24px",
+      "heading-4-size": "20px",
+      "heading-5-size": "16px",
+      "line-height-base": "1.5715",
+      "border-radius-base": "2px",
+      "border-radius-sm": "2px",
+      "control-border-radius": "2px",
+      "arrow-border-radius": "2px",
+      "padding-lg": "24px",
+      "padding-md": "16px",
+      "padding-sm": "12px",
+      "padding-xs": "8px",
+      "padding-xss": "4px",
+      "control-padding-horizontal": "12px",
+      "control-padding-horizontal-sm": "8px",
+      "margin-lg": "24px",
+      "margin-md": "16px",
+      "margin-sm": "12px",
+      "margin-xs": "8px",
+      "margin-xss": "4px",
+      "height-base": "32px",
+      "height-lg": "40px",
+      "height-sm": "24px",
+      "item-active-bg": "#e6f7ff",
+      "item-hover-bg": "#f5f5f5",
+      "iconfont-css-prefix": "anticon",
+      "link-color": "#1890ff",
+      "link-hover-color": "#40a9ff",
+      "link-active-color": "#096dd9",
+      "link-decoration": "none",
+      "link-hover-decoration": "none",
+      "link-focus-decoration": "none",
+      "link-focus-outline": "0",
+      "ease-base-out": "cubic-bezier(0.7, 0.3, 0.1, 1)",
+      "ease-base-in": "cubic-bezier(0.9, 0, 0.3, 0.7)",
+      "ease-out": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+      "ease-in": "cubic-bezier(0.55, 0.055, 0.675, 0.19)",
+      "ease-in-out": "cubic-bezier(0.645, 0.045, 0.355, 1)",
+      "ease-out-back": "cubic-bezier(0.12, 0.4, 0.29, 1.46)",
+      "ease-in-back": "cubic-bezier(0.71, -0.46, 0.88, 0.6)",
+      "ease-in-out-back": "cubic-bezier(0.71, -0.46, 0.29, 1.46)",
+      "ease-out-circ": "cubic-bezier(0.08, 0.82, 0.17, 1)",
+      "ease-in-circ": "cubic-bezier(0.6, 0.04, 0.98, 0.34)",
+      "ease-in-out-circ": "cubic-bezier(0.78, 0.14, 0.15, 0.86)",
+      "ease-out-quint": "cubic-bezier(0.23, 1, 0.32, 1)",
+      "ease-in-quint": "cubic-bezier(0.755, 0.05, 0.855, 0.06)",
+      "ease-in-out-quint": "cubic-bezier(0.86, 0, 0.07, 1)",
+      "border-color-base": "#d9d9d9",
+      "border-color-split": "#f0f0f0",
+      "border-color-inverse": "#fff",
+      "border-width-base": "1px",
+      "border-style-base": "solid",
+      "outline-blur-size": "0",
+      "outline-width": "2px",
+      "outline-color": "#1890ff",
+      "outline-fade": "20%",
+      "background-color-light": "#fafafa",
+      "background-color-base": "#f5f5f5",
+      "disabled-color": "rgba(0, 0, 0, 0.25)",
+      "disabled-bg": "#f5f5f5",
+      "disabled-active-bg": "#e6e6e6",
+      "disabled-color-dark": "rgba(255, 255, 255, 0.35)",
+      "shadow-color": "rgba(0, 0, 0, 0.15)",
+      "shadow-color-inverse": "#fff",
+      "box-shadow-base": "0 3px 6px -4px rgba(0, 0, 0, 0.12), 0 6px 16px 0 rgba(0, 0, 0, 0.08), 0 9px 28px 8px rgba(0, 0, 0, 0.05)",
+      "shadow-1-up": "0 -6px 16px -8px rgba(0, 0, 0, 0.08), 0 -9px 28px 0 rgba(0, 0, 0, 0.05), 0 -12px 48px 16px rgba(0, 0, 0, 0.03)",
+      "shadow-1-down": "0 6px 16px -8px rgba(0, 0, 0, 0.08), 0 9px 28px 0 rgba(0, 0, 0, 0.05), 0 12px 48px 16px rgba(0, 0, 0, 0.03)",
+      "shadow-1-left": "-6px 0 16px -8px rgba(0, 0, 0, 0.08), -9px 0 28px 0 rgba(0, 0, 0, 0.05), -12px 0 48px 16px rgba(0, 0, 0, 0.03)",
+      "shadow-1-right": "6px 0 16px -8px rgba(0, 0, 0, 0.08), 9px 0 28px 0 rgba(0, 0, 0, 0.05), 12px 0 48px 16px rgba(0, 0, 0, 0.03)",
+      "shadow-2": "0 3px 6px -4px rgba(0, 0, 0, 0.12), 0 6px 16px 0 rgba(0, 0, 0, 0.08), 0 9px 28px 8px rgba(0, 0, 0, 0.05)",
+      "btn-font-weight": "400",
+      "btn-border-radius-base": "2px",
+      "btn-border-radius-sm": "2px",
+      "btn-border-width": "1px",
+      "btn-border-style": "solid",
+      "btn-shadow": "0 2px 0 rgba(0, 0, 0, 0.015)",
+      "btn-primary-shadow": "0 2px 0 rgba(0, 0, 0, 0.045)",
+      "btn-text-shadow": "0 -1px 0 rgba(0, 0, 0, 0.12)",
+      "btn-primary-color": "#fff",
+      "btn-primary-bg": "#1890ff",
+      "btn-default-color": "rgba(0, 0, 0, 0.85)",
+      "btn-default-bg": "#fff",
+      "btn-default-border": "#d9d9d9",
+      "btn-danger-color": "#fff",
+      "btn-danger-bg": "#ff4d4f",
+      "btn-danger-border": "#ff4d4f",
+      "btn-disable-color": "rgba(0, 0, 0, 0.25)",
+      "btn-disable-bg": "#f5f5f5",
+      "btn-disable-border": "#d9d9d9",
+      "btn-default-ghost-color": "#fff",
+      "btn-default-ghost-bg": "transparent",
+      "btn-default-ghost-border": "#fff",
+      "btn-font-size-lg": "16px",
+      "btn-font-size-sm": "14px",
+      "btn-padding-horizontal-base": "15px",
+      "btn-padding-horizontal-lg": "15px",
+      "btn-padding-horizontal-sm": "7px",
+      "btn-height-base": "32px",
+      "btn-height-lg": "40px",
+      "btn-height-sm": "24px",
+      "btn-line-height": "1.5715",
+      "btn-circle-size": "32px",
+      "btn-circle-size-lg": "40px",
+      "btn-circle-size-sm": "24px",
+      "btn-square-size": "32px",
+      "btn-square-size-lg": "40px",
+      "btn-square-size-sm": "24px",
+      "btn-square-only-icon-size": "16px",
+      "btn-square-only-icon-size-sm": "14px",
+      "btn-square-only-icon-size-lg": "18px",
+      "btn-group-border": "#40a9ff",
+      "btn-link-hover-bg": "transparent",
+      "btn-text-hover-bg": "rgba(0, 0, 0, 0.018)",
+      "checkbox-size": "16px",
+      "checkbox-color": "#1890ff",
+      "checkbox-check-color": "#fff",
+      "checkbox-check-bg": "#fff",
+      "checkbox-border-width": "1px",
+      "checkbox-border-radius": "2px",
+      "checkbox-group-item-margin-right": "8px",
+      "descriptions-bg": "#fafafa",
+      "descriptions-title-margin-bottom": "20px",
+      "descriptions-default-padding": "16px 24px",
+      "descriptions-middle-padding": "12px 24px",
+      "descriptions-small-padding": "8px 16px",
+      "descriptions-item-padding-bottom": "16px",
+      "descriptions-item-trailing-colon": "true",
+      "descriptions-item-label-colon-margin-right": "8px",
+      "descriptions-item-label-colon-margin-left": "2px",
+      "descriptions-extra-color": "rgba(0, 0, 0, 0.85)",
+      "divider-text-padding": "1em",
+      "divider-orientation-margin": "5%",
+      "divider-color": "rgba(0, 0, 0, 0.06)",
+      "divider-vertical-gutter": "8px",
+      "dropdown-selected-color": "#1890ff",
+      "dropdown-menu-submenu-disabled-bg": "#fff",
+      "dropdown-selected-bg": "#e6f7ff",
+      "empty-font-size": "14px",
+      "radio-size": "16px",
+      "radio-top": "0.2em",
+      "radio-border-width": "1px",
+      "radio-dot-size": "8px",
+      "radio-dot-color": "#1890ff",
+      "radio-dot-disabled-color": "rgba(0, 0, 0, 0.2)",
+      "radio-solid-checked-color": "#fff",
+      "radio-button-bg": "#fff",
+      "radio-button-checked-bg": "#fff",
+      "radio-button-color": "rgba(0, 0, 0, 0.85)",
+      "radio-button-hover-color": "#40a9ff",
+      "radio-button-active-color": "#096dd9",
+      "radio-button-padding-horizontal": "15px",
+      "radio-disabled-button-checked-bg": "#e6e6e6",
+      "radio-disabled-button-checked-color": "rgba(0, 0, 0, 0.25)",
+      "radio-wrapper-margin-right": "8px",
+      "screen-xs": "480px",
+      "screen-xs-min": "480px",
+      "screen-sm": "576px",
+      "screen-sm-min": "576px",
+      "screen-md": "768px",
+      "screen-md-min": "768px",
+      "screen-lg": "992px",
+      "screen-lg-min": "992px",
+      "screen-xl": "1200px",
+      "screen-xl-min": "1200px",
+      "screen-xxl": "1600px",
+      "screen-xxl-min": "1600px",
+      "screen-xs-max": "575px",
+      "screen-sm-max": "767px",
+      "screen-md-max": "991px",
+      "screen-lg-max": "1199px",
+      "screen-xl-max": "1599px",
+      "grid-columns": "24",
+      "layout-header-background": "#001529",
+      "layout-header-height": "64px",
+      "layout-header-padding": "0 50px",
+      "layout-header-color": "rgba(0, 0, 0, 0.85)",
+      "layout-footer-padding": "24px 50px",
+      "layout-footer-background": "#f0f2f5",
+      "layout-sider-background": "#001529",
+      "layout-trigger-height": "48px",
+      "layout-trigger-background": "#002140",
+      "layout-trigger-color": "#fff",
+      "layout-zero-trigger-width": "36px",
+      "layout-zero-trigger-height": "42px",
+      "layout-sider-background-light": "#fff",
+      "layout-trigger-background-light": "#fff",
+      "layout-trigger-color-light": "rgba(0, 0, 0, 0.85)",
+      "zindex-badge": "auto",
+      "zindex-table-fixed": "2",
+      "zindex-affix": "10",
+      "zindex-back-top": "10",
+      "zindex-picker-panel": "10",
+      "zindex-popup-close": "10",
+      "zindex-modal": "1000",
+      "zindex-modal-mask": "1000",
+      "zindex-message": "1010",
+      "zindex-notification": "1010",
+      "zindex-popover": "1030",
+      "zindex-dropdown": "1050",
+      "zindex-picker": "1050",
+      "zindex-popoconfirm": "1060",
+      "zindex-tooltip": "1070",
+      "zindex-image": "1080",
+      "animation-duration-slow": "0.3s",
+      "animation-duration-base": "0.2s",
+      "animation-duration-fast": "0.1s",
+      "collapse-panel-border-radius": "2px",
+      "dropdown-menu-bg": "#fff",
+      "dropdown-vertical-padding": "5px",
+      "dropdown-edge-child-vertical-padding": "4px",
+      "dropdown-font-size": "14px",
+      "dropdown-line-height": "22px",
+      "label-required-color": "#ff4d4f",
+      "label-color": "rgba(0, 0, 0, 0.85)",
+      "form-warning-input-bg": "#fff",
+      "form-item-margin-bottom": "24px",
+      "form-item-trailing-colon": "true",
+      "form-vertical-label-padding": "0 0 8px",
+      "form-vertical-label-margin": "0",
+      "form-item-label-font-size": "14px",
+      "form-item-label-height": "32px",
+      "form-item-label-colon-margin-right": "8px",
+      "form-item-label-colon-margin-left": "2px",
+      "form-error-input-bg": "#fff",
+      "input-height-base": "32px",
+      "input-height-lg": "40px",
+      "input-height-sm": "24px",
+      "input-padding-horizontal": "11px",
+      "input-padding-horizontal-base": "11px",
+      "input-padding-horizontal-sm": "7px",
+      "input-padding-horizontal-lg": "11px",
+      "input-padding-vertical-base": "4px",
+      "input-padding-vertical-sm": "0px",
+      "input-padding-vertical-lg": "6.5px",
+      "input-placeholder-color": "#bfbfbf",
+      "input-color": "rgba(0, 0, 0, 0.85)",
+      "input-icon-color": "rgba(0, 0, 0, 0.85)",
+      "input-border-color": "#d9d9d9",
+      "input-bg": "#fff",
+      "input-number-hover-border-color": "#40a9ff",
+      "input-number-handler-active-bg": "#f4f4f4",
+      "input-number-handler-hover-bg": "#40a9ff",
+      "input-number-handler-bg": "#fff",
+      "input-number-handler-border-color": "#d9d9d9",
+      "input-addon-bg": "#fafafa",
+      "input-hover-border-color": "#40a9ff",
+      "input-disabled-bg": "#f5f5f5",
+      "input-outline-offset": "0 0",
+      "input-icon-hover-color": "rgba(0, 0, 0, 0.85)",
+      "input-disabled-color": "rgba(0, 0, 0, 0.25)",
+      "mentions-dropdown-bg": "#fff",
+      "mentions-dropdown-menu-item-hover-bg": "#fff",
+      "select-border-color": "#d9d9d9",
+      "select-item-selected-color": "rgba(0, 0, 0, 0.85)",
+      "select-item-selected-font-weight": "600",
+      "select-dropdown-bg": "#fff",
+      "select-item-selected-bg": "#e6f7ff",
+      "select-item-active-bg": "#f5f5f5",
+      "select-dropdown-vertical-padding": "5px",
+      "select-dropdown-font-size": "14px",
+      "select-dropdown-line-height": "22px",
+      "select-dropdown-height": "32px",
+      "select-background": "#fff",
+      "select-clear-background": "#fff",
+      "select-selection-item-bg": "#f5f5f5",
+      "select-selection-item-border-color": "#f0f0f0",
+      "select-single-item-height-lg": "40px",
+      "select-multiple-item-height": "24px",
+      "select-multiple-item-height-lg": "32px",
+      "select-multiple-item-spacing-half": "2px",
+      "select-multiple-disabled-background": "#f5f5f5",
+      "select-multiple-item-disabled-color": "#bfbfbf",
+      "select-multiple-item-disabled-border-color": "#d9d9d9",
+      "cascader-bg": "#fff",
+      "cascader-item-selected-bg": "#e6f7ff",
+      "cascader-menu-bg": "#fff",
+      "cascader-menu-border-color-split": "#f0f0f0",
+      "cascader-dropdown-vertical-padding": "5px",
+      "cascader-dropdown-edge-child-vertical-padding": "4px",
+      "cascader-dropdown-font-size": "14px",
+      "cascader-dropdown-line-height": "22px",
+      "anchor-bg": "transparent",
+      "anchor-border-color": "#f0f0f0",
+      "anchor-link-top": "4px",
+      "anchor-link-left": "16px",
+      "anchor-link-padding": "4px 0 4px 16px",
+      "tooltip-max-width": "250px",
+      "tooltip-color": "#fff",
+      "tooltip-bg": "rgba(0, 0, 0, 0.75)",
+      "tooltip-arrow-width": "11.3137085px",
+      "tooltip-distance": "14.3137085px",
+      "tooltip-arrow-color": "rgba(0, 0, 0, 0.75)",
+      "tooltip-border-radius": "2px",
+      "popover-bg": "#fff",
+      "popover-color": "rgba(0, 0, 0, 0.85)",
+      "popover-min-width": "177px",
+      "popover-min-height": "32px",
+      "popover-arrow-width": "11.3137085px",
+      "popover-arrow-color": "#fff",
+      "popover-arrow-outer-color": "#fff",
+      "popover-distance": "15.3137085px",
+      "popover-padding-horizontal": "16px",
+      "modal-header-padding-vertical": "16px",
+      "modal-header-padding-horizontal": "24px",
+      "modal-header-bg": "#fff",
+      "modal-header-padding": "16px 24px",
+      "modal-header-border-width": "1px",
+      "modal-header-border-style": "solid",
+      "modal-header-title-line-height": "22px",
+      "modal-header-title-font-size": "16px",
+      "modal-header-border-color-split": "#f0f0f0",
+      "modal-header-close-size": "54px",
+      "modal-content-bg": "#fff",
+      "modal-heading-color": "rgba(0, 0, 0, 0.85)",
+      "modal-close-color": "rgba(0, 0, 0, 0.45)",
+      "modal-footer-bg": "transparent",
+      "modal-footer-border-color-split": "#f0f0f0",
+      "modal-footer-border-style": "solid",
+      "modal-footer-padding-vertical": "10px",
+      "modal-footer-padding-horizontal": "16px",
+      "modal-footer-border-width": "1px",
+      "modal-mask-bg": "rgba(0, 0, 0, 0.45)",
+      "modal-confirm-title-font-size": "16px",
+      "modal-border-radius": "2px",
+      "progress-default-color": "#1890ff",
+      "progress-remaining-color": "#f5f5f5",
+      "progress-info-text-color": "rgba(0, 0, 0, 0.85)",
+      "progress-radius": "100px",
+      "progress-steps-item-bg": "#f3f3f3",
+      "progress-text-font-size": "1em",
+      "progress-text-color": "rgba(0, 0, 0, 0.85)",
+      "progress-circle-text-font-size": "1em",
+      "menu-inline-toplevel-item-height": "40px",
+      "menu-item-height": "40px",
+      "menu-item-group-height": "1.5715",
+      "menu-collapsed-width": "80px",
+      "menu-bg": "#fff",
+      "menu-popup-bg": "#fff",
+      "menu-item-color": "rgba(0, 0, 0, 0.85)",
+      "menu-inline-submenu-bg": "#fafafa",
+      "menu-highlight-color": "#1890ff",
+      "menu-highlight-danger-color": "#ff4d4f",
+      "menu-item-active-bg": "#e6f7ff",
+      "menu-item-active-danger-bg": "#fff1f0",
+      "menu-item-active-border-width": "3px",
+      "menu-item-group-title-color": "rgba(0, 0, 0, 0.45)",
+      "menu-item-vertical-margin": "4px",
+      "menu-item-font-size": "14px",
+      "menu-item-boundary-margin": "8px",
+      "menu-item-padding-horizontal": "20px",
+      "menu-item-padding": "0 20px",
+      "menu-horizontal-line-height": "46px",
+      "menu-icon-margin-right": "10px",
+      "menu-icon-size": "14px",
+      "menu-icon-size-lg": "16px",
+      "menu-item-group-title-font-size": "14px",
+      "menu-dark-color": "rgba(255, 255, 255, 0.65)",
+      "menu-dark-danger-color": "#ff4d4f",
+      "menu-dark-bg": "#001529",
+      "menu-dark-arrow-color": "#fff",
+      "menu-dark-inline-submenu-bg": "#000c17",
+      "menu-dark-highlight-color": "#fff",
+      "menu-dark-item-active-bg": "#1890ff",
+      "menu-dark-item-active-danger-bg": "#ff4d4f",
+      "menu-dark-selected-item-icon-color": "#fff",
+      "menu-dark-selected-item-text-color": "#fff",
+      "menu-dark-item-hover-bg": "transparent",
+      "spin-dot-size-sm": "14px",
+      "spin-dot-size": "20px",
+      "spin-dot-size-lg": "32px",
+      "table-bg": "#fff",
+      "table-header-bg": "#fafafa",
+      "table-header-color": "rgba(0, 0, 0, 0.85)",
+      "table-header-sort-bg": "#f5f5f5",
+      "table-row-hover-bg": "#fafafa",
+      "table-selected-row-color": "inherit",
+      "table-selected-row-bg": "#e6f7ff",
+      "table-selected-row-hover-bg": "#dcf4ff",
+      "table-expanded-row-bg": "#fbfbfb",
+      "table-padding-vertical": "16px",
+      "table-padding-horizontal": "16px",
+      "table-padding-vertical-md": "12px",
+      "table-padding-horizontal-md": "8px",
+      "table-padding-vertical-sm": "8px",
+      "table-padding-horizontal-sm": "8px",
+      "table-border-color": "#f0f0f0",
+      "table-border-radius-base": "2px",
+      "table-footer-bg": "#fafafa",
+      "table-footer-color": "rgba(0, 0, 0, 0.85)",
+      "table-header-bg-sm": "#fafafa",
+      "table-font-size": "14px",
+      "table-font-size-md": "14px",
+      "table-font-size-sm": "14px",
+      "table-header-cell-split-color": "rgba(0, 0, 0, 0.06)",
+      "table-header-sort-active-bg": "rgba(0, 0, 0, 0.04)",
+      "table-fixed-header-sort-active-bg": "#f5f5f5",
+      "table-header-filter-active-bg": "rgba(0, 0, 0, 0.04)",
+      "table-filter-btns-bg": "inherit",
+      "table-filter-dropdown-bg": "#fff",
+      "table-expand-icon-bg": "#fff",
+      "table-selection-column-width": "32px",
+      "table-sticky-scroll-bar-bg": "rgba(0, 0, 0, 0.35)",
+      "table-sticky-scroll-bar-radius": "4px",
+      "tag-border-radius": "2px",
+      "tag-default-bg": "#fafafa",
+      "tag-default-color": "rgba(0, 0, 0, 0.85)",
+      "tag-font-size": "12px",
+      "tag-line-height": "20px",
+      "picker-bg": "#fff",
+      "picker-basic-cell-hover-color": "#f5f5f5",
+      "picker-basic-cell-active-with-range-color": "#e6f7ff",
+      "picker-basic-cell-hover-with-range-color": "#cbe6ff",
+      "picker-basic-cell-disabled-bg": "rgba(0, 0, 0, 0.04)",
+      "picker-border-color": "#f0f0f0",
+      "picker-date-hover-range-border-color": "#7ec1ff",
+      "picker-date-hover-range-color": "#cbe6ff",
+      "picker-time-panel-column-width": "56px",
+      "picker-time-panel-column-height": "224px",
+      "picker-time-panel-cell-height": "28px",
+      "picker-panel-cell-height": "24px",
+      "picker-panel-cell-width": "36px",
+      "picker-text-height": "40px",
+      "picker-panel-without-time-cell-height": "66px",
+      "calendar-bg": "#fff",
+      "calendar-input-bg": "#fff",
+      "calendar-border-color": "#fff",
+      "calendar-item-active-bg": "#e6f7ff",
+      "calendar-column-active-bg": "rgba(230, 247, 255, 0.2)",
+      "calendar-full-bg": "#fff",
+      "calendar-full-panel-bg": "#fff",
+      "carousel-dot-width": "16px",
+      "carousel-dot-height": "3px",
+      "carousel-dot-active-width": "24px",
+      "badge-height": "20px",
+      "badge-height-sm": "14px",
+      "badge-dot-size": "6px",
+      "badge-font-size": "12px",
+      "badge-font-size-sm": "12px",
+      "badge-font-weight": "normal",
+      "badge-status-size": "6px",
+      "badge-text-color": "#fff",
+      "badge-color": "#ff4d4f",
+      "rate-star-color": "#fadb14",
+      "rate-star-bg": "#f0f0f0",
+      "rate-star-size": "20px",
+      "rate-star-hover-scale": "scale(1.1)",
+      "card-head-color": "rgba(0, 0, 0, 0.85)",
+      "card-head-background": "transparent",
+      "card-head-font-size": "16px",
+      "card-head-font-size-sm": "14px",
+      "card-head-padding": "16px",
+      "card-head-padding-sm": "8px",
+      "card-head-height": "48px",
+      "card-head-height-sm": "36px",
+      "card-inner-head-padding": "12px",
+      "card-padding-base": "24px",
+      "card-padding-base-sm": "12px",
+      "card-actions-background": "#fff",
+      "card-actions-li-margin": "12px 0",
+      "card-skeleton-bg": "#cfd8dc",
+      "card-background": "#fff",
+      "card-shadow": "0 1px 2px -2px rgba(0, 0, 0, 0.16), 0 3px 6px 0 rgba(0, 0, 0, 0.12), 0 5px 12px 4px rgba(0, 0, 0, 0.09)",
+      "card-radius": "2px",
+      "card-head-tabs-margin-bottom": "-17px",
+      "card-head-extra-color": "rgba(0, 0, 0, 0.85)",
+      "comment-bg": "inherit",
+      "comment-padding-base": "16px 0",
+      "comment-nest-indent": "44px",
+      "comment-font-size-base": "14px",
+      "comment-font-size-sm": "12px",
+      "comment-author-name-color": "rgba(0, 0, 0, 0.45)",
+      "comment-author-time-color": "#ccc",
+      "comment-action-color": "rgba(0, 0, 0, 0.45)",
+      "comment-action-hover-color": "#595959",
+      "comment-actions-margin-bottom": "inherit",
+      "comment-actions-margin-top": "12px",
+      "comment-content-detail-p-margin-bottom": "inherit",
+      "tabs-card-head-background": "#fafafa",
+      "tabs-card-height": "40px",
+      "tabs-card-active-color": "#1890ff",
+      "tabs-card-horizontal-padding": "8px 16px",
+      "tabs-card-horizontal-padding-sm": "6px 16px",
+      "tabs-card-horizontal-padding-lg": "7px 16px 6px",
+      "tabs-title-font-size": "14px",
+      "tabs-title-font-size-lg": "16px",
+      "tabs-title-font-size-sm": "14px",
+      "tabs-ink-bar-color": "#1890ff",
+      "tabs-bar-margin": "0 0 16px 0",
+      "tabs-horizontal-gutter": "32px",
+      "tabs-horizontal-margin": "0 0 0 32px",
+      "tabs-horizontal-margin-rtl": "0 0 0 32px",
+      "tabs-horizontal-padding": "12px 0",
+      "tabs-horizontal-padding-lg": "16px 0",
+      "tabs-horizontal-padding-sm": "8px 0",
+      "tabs-vertical-padding": "8px 24px",
+      "tabs-vertical-margin": "16px 0 0 0",
+      "tabs-scrolling-size": "32px",
+      "tabs-highlight-color": "#1890ff",
+      "tabs-hover-color": "#40a9ff",
+      "tabs-active-color": "#096dd9",
+      "tabs-card-gutter": "2px",
+      "tabs-card-tab-active-border-top": "2px solid transparent",
+      "back-top-color": "#fff",
+      "back-top-bg": "rgba(0, 0, 0, 0.45)",
+      "back-top-hover-bg": "rgba(0, 0, 0, 0.85)",
+      "avatar-size-base": "32px",
+      "avatar-size-lg": "40px",
+      "avatar-size-sm": "24px",
+      "avatar-font-size-base": "18px",
+      "avatar-font-size-lg": "24px",
+      "avatar-font-size-sm": "14px",
+      "avatar-bg": "#ccc",
+      "avatar-color": "#fff",
+      "avatar-border-radius": "2px",
+      "avatar-group-overlapping": "-8px",
+      "avatar-group-space": "3px",
+      "avatar-group-border-color": "#fff",
+      "switch-height": "22px",
+      "switch-sm-height": "16px",
+      "switch-min-width": "44px",
+      "switch-sm-min-width": "28px",
+      "switch-disabled-opacity": "0.4",
+      "switch-color": "#1890ff",
+      "switch-bg": "#fff",
+      "switch-shadow-color": "rgba(0, 35, 11, 0.2)",
+      "switch-padding": "2px",
+      "switch-inner-margin-min": "7px",
+      "switch-inner-margin-max": "25px",
+      "switch-sm-inner-margin-min": "5px",
+      "switch-sm-inner-margin-max": "18px",
+      "pagination-item-bg": "#fff",
+      "pagination-item-size": "32px",
+      "pagination-item-size-sm": "24px",
+      "pagination-font-family": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'",
+      "pagination-font-weight-active": "500",
+      "pagination-item-bg-active": "#fff",
+      "pagination-item-link-bg": "#fff",
+      "pagination-item-disabled-color-active": "rgba(0, 0, 0, 0.25)",
+      "pagination-item-disabled-bg-active": "#e6e6e6",
+      "pagination-item-input-bg": "#fff",
+      "pagination-mini-options-size-changer-top": "0px",
+      "page-header-padding": "24px",
+      "page-header-padding-vertical": "16px",
+      "page-header-padding-breadcrumb": "12px",
+      "page-header-content-padding-vertical": "12px",
+      "page-header-back-color": "#000",
+      "page-header-ghost-bg": "inherit",
+      "page-header-heading-title": "20px",
+      "page-header-heading-sub-title": "14px",
+      "page-header-tabs-tab-font-size": "16px",
+      "breadcrumb-base-color": "rgba(0, 0, 0, 0.45)",
+      "breadcrumb-last-item-color": "rgba(0, 0, 0, 0.85)",
+      "breadcrumb-font-size": "14px",
+      "breadcrumb-icon-font-size": "14px",
+      "breadcrumb-link-color": "rgba(0, 0, 0, 0.45)",
+      "breadcrumb-link-color-hover": "rgba(0, 0, 0, 0.85)",
+      "breadcrumb-separator-color": "rgba(0, 0, 0, 0.45)",
+      "breadcrumb-separator-margin": "0 8px",
+      "slider-margin": "10px 6px 10px",
+      "slider-rail-background-color": "#f5f5f5",
+      "slider-rail-background-color-hover": "#e1e1e1",
+      "slider-track-background-color": "#91d5ff",
+      "slider-track-background-color-hover": "#69c0ff",
+      "slider-handle-border-width": "2px",
+      "slider-handle-background-color": "#fff",
+      "slider-handle-color": "#91d5ff",
+      "slider-handle-color-hover": "#69c0ff",
+      "slider-handle-color-focus": "#46a6ff",
+      "slider-handle-color-focus-shadow": "rgba(24, 144, 255, 0.12)",
+      "slider-handle-color-tooltip-open": "#1890ff",
+      "slider-handle-size": "14px",
+      "slider-handle-margin-top": "-5px",
+      "slider-handle-shadow": "0",
+      "slider-dot-border-color": "#f0f0f0",
+      "slider-dot-border-color-active": "#8cc8ff",
+      "slider-disabled-color": "rgba(0, 0, 0, 0.25)",
+      "slider-disabled-background-color": "#fff",
+      "tree-bg": "#fff",
+      "tree-title-height": "24px",
+      "tree-child-padding": "18px",
+      "tree-directory-selected-color": "#fff",
+      "tree-directory-selected-bg": "#1890ff",
+      "tree-node-hover-bg": "#f5f5f5",
+      "tree-node-selected-bg": "#bae7ff",
+      "collapse-header-padding": "12px 16px",
+      "collapse-header-padding-extra": "40px",
+      "collapse-header-bg": "#fafafa",
+      "collapse-content-padding": "16px",
+      "collapse-content-bg": "#fff",
+      "collapse-header-arrow-left": "16px",
+      "skeleton-color": "rgba(190, 190, 190, 0.2)",
+      "skeleton-to-color": "rgba(129, 129, 129, 0.24)",
+      "skeleton-paragraph-margin-top": "28px",
+      "skeleton-paragraph-li-margin-top": "16px",
+      "skeleton-paragraph-li-height": "16px",
+      "skeleton-title-height": "16px",
+      "skeleton-title-paragraph-margin-top": "24px",
+      "transfer-header-height": "40px",
+      "transfer-item-height": "32px",
+      "transfer-disabled-bg": "#f5f5f5",
+      "transfer-list-height": "200px",
+      "transfer-item-hover-bg": "#f5f5f5",
+      "transfer-item-selected-hover-bg": "#dcf4ff",
+      "transfer-item-padding-vertical": "6px",
+      "transfer-list-search-icon-top": "12px",
+      "message-notice-content-padding": "10px 16px",
+      "message-notice-content-bg": "#fff",
+      "wave-animation-width": "6px",
+      "alert-success-border-color": "#b7eb8f",
+      "alert-success-bg-color": "#f6ffed",
+      "alert-success-icon-color": "#52c41a",
+      "alert-info-border-color": "#91d5ff",
+      "alert-info-bg-color": "#e6f7ff",
+      "alert-info-icon-color": "#1890ff",
+      "alert-warning-border-color": "#ffe58f",
+      "alert-warning-bg-color": "#fffbe6",
+      "alert-warning-icon-color": "#faad14",
+      "alert-error-border-color": "#ffccc7",
+      "alert-error-bg-color": "#fff2f0",
+      "alert-error-icon-color": "#ff4d4f",
+      "alert-message-color": "rgba(0, 0, 0, 0.85)",
+      "alert-text-color": "rgba(0, 0, 0, 0.85)",
+      "alert-close-color": "rgba(0, 0, 0, 0.45)",
+      "alert-close-hover-color": "rgba(0, 0, 0, 0.75)",
+      "alert-no-icon-padding-vertical": "8px",
+      "alert-with-description-no-icon-padding-vertical": "15px",
+      "alert-with-description-padding-vertical": "15px",
+      "alert-with-description-padding": "15px 15px 15px 24px",
+      "alert-icon-top": "12.0005px",
+      "alert-with-description-icon-size": "24px",
+      "list-header-background": "transparent",
+      "list-footer-background": "transparent",
+      "list-empty-text-padding": "16px",
+      "list-item-padding": "12px 0",
+      "list-item-padding-sm": "8px 16px",
+      "list-item-padding-lg": "16px 24px",
+      "list-item-meta-margin-bottom": "16px",
+      "list-item-meta-avatar-margin-right": "16px",
+      "list-item-meta-title-margin-bottom": "12px",
+      "list-customize-card-bg": "#fff",
+      "list-item-meta-description-font-size": "14px",
+      "statistic-title-font-size": "14px",
+      "statistic-content-font-size": "24px",
+      "statistic-unit-font-size": "24px",
+      "statistic-font-family": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'",
+      "drawer-header-padding": "16px 24px",
+      "drawer-bg": "#fff",
+      "drawer-footer-padding-vertical": "10px",
+      "drawer-footer-padding-horizontal": "16px",
+      "drawer-header-close-size": "56px",
+      "drawer-title-font-size": "16px",
+      "drawer-title-line-height": "22px",
+      "timeline-width": "2px",
+      "timeline-color": "#f0f0f0",
+      "timeline-dot-border-width": "2px",
+      "timeline-dot-color": "#1890ff",
+      "timeline-dot-bg": "#fff",
+      "timeline-item-padding-bottom": "20px",
+      "typography-title-font-weight": "600",
+      "typography-title-margin-top": "1.2em",
+      "typography-title-margin-bottom": "0.5em",
+      "upload-actions-color": "rgba(0, 0, 0, 0.45)",
+      "process-tail-color": "#f0f0f0",
+      "steps-nav-arrow-color": "rgba(0, 0, 0, 0.25)",
+      "steps-background": "#fff",
+      "steps-icon-size": "32px",
+      "steps-icon-custom-size": "32px",
+      "steps-icon-custom-top": "0px",
+      "steps-icon-custom-font-size": "24px",
+      "steps-icon-top": "-0.5px",
+      "steps-icon-font-size": "16px",
+      "steps-icon-margin": "0 8px 0 0",
+      "steps-title-line-height": "32px",
+      "steps-small-icon-size": "24px",
+      "steps-small-icon-margin": "0 8px 0 0",
+      "steps-dot-size": "8px",
+      "steps-dot-top": "2px",
+      "steps-current-dot-size": "10px",
+      "steps-description-max-width": "140px",
+      "steps-nav-content-max-width": "auto",
+      "steps-vertical-icon-width": "16px",
+      "steps-vertical-tail-width": "16px",
+      "steps-vertical-tail-width-sm": "12px",
+      "notification-bg": "#fff",
+      "notification-padding-vertical": "16px",
+      "notification-padding-horizontal": "24px",
+      "result-title-font-size": "24px",
+      "result-subtitle-font-size": "14px",
+      "result-icon-font-size": "72px",
+      "result-extra-margin": "24px 0 0 0",
+      "image-size-base": "48px",
+      "image-font-size-base": "24px",
+      "image-bg": "#f5f5f5",
+      "image-color": "#fff",
+      "image-mask-font-size": "16px",
+      "image-preview-operation-size": "18px",
+      "image-preview-operation-color": "rgba(255, 255, 255, 0.85)",
+      "image-preview-operation-disabled-color": "rgba(255, 255, 255, 0.25)",
+      "segmented-bg": "rgba(0, 0, 0, 0.04)",
+      "segmented-hover-bg": "rgba(0, 0, 0, 0.06)",
+      "segmented-selected-bg": "#fff",
+      "segmented-label-color": "rgba(0, 0, 0, 0.65)",
+      "segmented-label-hover-color": "#262626"
+    }
+  },
+  "routes": {
+    "1": {
+      "path": "/login",
+      "layout": false,
+      "file": "@/pages/Login.tsx",
+      "id": "1",
+      "absPath": "/login",
+      "__content": "import { useCallback, useEffect } from 'react';\r\nimport { Button, Card, Form, Input, Typography, message, Spin } from 'antd';\r\nimport { Link, useNavigate, useSearchParams } from 'umi';\r\nimport { useAppDispatch, useAppSelector } from '@/hooks';\r\nimport { bootstrapAuth, login } from '@/store/slices/authSlice';\r\n\r\nexport default function LoginPage() {\r\n  const nav = useNavigate();\r\n  const [params] = useSearchParams();\r\n  const dispatch = useAppDispatch();\r\n  const { ready, token, user } = useAppSelector((s) => s.auth);\r\n\r\n  useEffect(() => {\r\n    dispatch(bootstrapAuth());\r\n  }, [dispatch]);\r\n\r\n  useEffect(() => {\r\n    if (!ready) return;\r\n    if (token && user) {\r\n      const r = params.get('redirect');\r\n      nav(r && r.startsWith('/') ? r : '/scheduling', { replace: true });\r\n    }\r\n  }, [ready, token, user, nav, params]);\r\n\r\n  const onFinish = useCallback(\r\n    async (v: { username: string; password: string }) => {\r\n      try {\r\n        await dispatch(login(v)).unwrap();\r\n        message.success('Đăng nhập thành công');\r\n        const r = params.get('redirect');\r\n        nav(r && r.startsWith('/') ? r : '/scheduling', { replace: true });\r\n      } catch (e) {\r\n        message.error(typeof e === 'string' ? e : 'Đăng nhập thất bại');\r\n      }\r\n    },\r\n    [dispatch, nav, params],\r\n  );\r\n\r\n  if (!ready) {\r\n    return <Spin size=\"large\" style={{ display: 'block', margin: '40vh auto' }} />;\r\n  }\r\n\r\n  return (\r\n    <div\r\n      style={{\r\n        minHeight: '100vh',\r\n        display: 'flex',\r\n        alignItems: 'center',\r\n        justifyContent: 'center',\r\n        background: 'linear-gradient(145deg, #e6f4ff 0%, #f9f0ff 50%, #fff 100%)',\r\n        padding: 24,\r\n      }}\r\n    >\r\n      <Card style={{ width: 400, boxShadow: '0 8px 24px rgba(0,0,0,.08)' }} title=\"Đăng nhập\">\r\n        <Typography.Paragraph type=\"secondary\" style={{ marginTop: 0 }}>\r\n          Tài khoản quản trị mặc định: <Typography.Text code>admin</Typography.Text> /{' '}\r\n          <Typography.Text code>admin123</Typography.Text>\r\n        </Typography.Paragraph>\r\n        <Form layout=\"vertical\" onFinish={onFinish} requiredMark={false}>\r\n          <Form.Item name=\"username\" label=\"Tên đăng nhập\" rules={[{ required: true }]}>\r\n            <Input autoComplete=\"username\" />\r\n          </Form.Item>\r\n          <Form.Item name=\"password\" label=\"Mật khẩu\" rules={[{ required: true }]}>\r\n            <Input.Password autoComplete=\"current-password\" />\r\n          </Form.Item>\r\n          <Button type=\"primary\" htmlType=\"submit\" block size=\"large\">\r\n            Đăng nhập\r\n          </Button>\r\n        </Form>\r\n        <Typography.Paragraph style={{ marginBottom: 0, marginTop: 16 }}>\r\n          Chưa có tài khoản? <Link to=\"/register\">Đăng ký nhân viên</Link>\r\n        </Typography.Paragraph>\r\n      </Card>\r\n    </div>\r\n  );\r\n}\r\n",
+      "__isJSFile": true,
+      "__absFile": "G:/cinema-management/src/pages/Login.tsx"
+    },
+    "2": {
+      "path": "/register",
+      "layout": false,
+      "file": "@/pages/Register.tsx",
+      "id": "2",
+      "absPath": "/register",
+      "__content": "import { useCallback, useEffect } from 'react';\r\nimport { Button, Card, Form, Input, Typography, message, Spin } from 'antd';\r\nimport { Link, useNavigate } from 'umi';\r\nimport { useAppDispatch, useAppSelector } from '@/hooks';\r\nimport { bootstrapAuth, register } from '@/store/slices/authSlice';\r\n\r\nexport default function RegisterPage() {\r\n  const nav = useNavigate();\r\n  const dispatch = useAppDispatch();\r\n  const { ready, token, user } = useAppSelector((s) => s.auth);\r\n\r\n  useEffect(() => {\r\n    dispatch(bootstrapAuth());\r\n  }, [dispatch]);\r\n\r\n  useEffect(() => {\r\n    if (!ready) return;\r\n    if (token && user) nav('/scheduling', { replace: true });\r\n  }, [ready, token, user, nav]);\r\n\r\n  const onFinish = useCallback(\r\n    async (v: { username: string; password: string; confirm: string }) => {\r\n      if (v.password !== v.confirm) {\r\n        message.error('Mật khẩu xác nhận không khớp');\r\n        return;\r\n      }\r\n      try {\r\n        await dispatch(register({ username: v.username, password: v.password })).unwrap();\r\n        message.success('Đăng ký thành công — đã đăng nhập');\r\n        nav('/scheduling', { replace: true });\r\n      } catch (e) {\r\n        message.error(typeof e === 'string' ? e : 'Đăng ký thất bại');\r\n      }\r\n    },\r\n    [dispatch, nav],\r\n  );\r\n\r\n  if (!ready) {\r\n    return <Spin size=\"large\" style={{ display: 'block', margin: '40vh auto' }} />;\r\n  }\r\n\r\n  return (\r\n    <div\r\n      style={{\r\n        minHeight: '100vh',\r\n        display: 'flex',\r\n        alignItems: 'center',\r\n        justifyContent: 'center',\r\n        background: 'linear-gradient(145deg, #fff7e6 0%, #e6fffb 45%, #fff 100%)',\r\n        padding: 24,\r\n      }}\r\n    >\r\n      <Card style={{ width: 400, boxShadow: '0 8px 24px rgba(0,0,0,.08)' }} title=\"Đăng ký nhân viên\">\r\n        <Typography.Paragraph type=\"secondary\" style={{ marginTop: 0 }}>\r\n          Tài khoản mới có quyền <strong>nhân viên</strong> (bán vé, lên lịch, thống kê). Chỉ{' '}\r\n          <strong>quản trị viên</strong> mới quản lý danh sách rạp và phim.\r\n        </Typography.Paragraph>\r\n        <Form layout=\"vertical\" onFinish={onFinish} requiredMark={false}>\r\n          <Form.Item name=\"username\" label=\"Tên đăng nhập\" rules={[{ required: true, min: 3 }]}>\r\n            <Input autoComplete=\"username\" />\r\n          </Form.Item>\r\n          <Form.Item name=\"password\" label=\"Mật khẩu\" rules={[{ required: true, min: 4 }]}>\r\n            <Input.Password autoComplete=\"new-password\" />\r\n          </Form.Item>\r\n          <Form.Item name=\"confirm\" label=\"Xác nhận mật khẩu\" rules={[{ required: true }]}>\r\n            <Input.Password autoComplete=\"new-password\" />\r\n          </Form.Item>\r\n          <Button type=\"primary\" htmlType=\"submit\" block size=\"large\">\r\n            Đăng ký\r\n          </Button>\r\n        </Form>\r\n        <Typography.Paragraph style={{ marginBottom: 0, marginTop: 16 }}>\r\n          Đã có tài khoản? <Link to=\"/login\">Đăng nhập</Link>\r\n        </Typography.Paragraph>\r\n      </Card>\r\n    </div>\r\n  );\r\n}\r\n",
+      "__isJSFile": true,
+      "__absFile": "G:/cinema-management/src/pages/Register.tsx"
+    },
+    "3": {
+      "path": "",
+      "parentId": "4",
+      "id": "3",
+      "absPath": "/",
+      "originPath": "/"
+    },
+    "4": {
+      "path": "/",
+      "isWrapper": true,
+      "file": "@/wrappers/Auth.tsx",
+      "id": "4",
+      "absPath": "/",
+      "__content": "import type { ReactNode } from 'react';\r\nimport { useEffect } from 'react';\r\nimport { Spin } from 'antd';\r\nimport { Navigate, useLocation } from 'umi';\r\nimport { useAppDispatch, useAppSelector } from '@/hooks';\r\nimport { bootstrapAuth } from '@/store/slices/authSlice';\r\n\r\nexport default function AuthWrapper({ children }: { children: ReactNode }) {\r\n  const dispatch = useAppDispatch();\r\n  const { ready, token, user } = useAppSelector((s) => s.auth);\r\n  const loc = useLocation();\r\n\r\n  useEffect(() => {\r\n    dispatch(bootstrapAuth());\r\n  }, [dispatch]);\r\n\r\n  if (!ready) {\r\n    return <Spin size=\"large\" tip=\"Đang kiểm tra phiên đăng nhập…\" style={{ display: 'block', margin: '28vh auto' }} />;\r\n  }\r\n\r\n  if (!token || !user) {\r\n    const to = `/login?redirect=${encodeURIComponent(loc.pathname + loc.search)}`;\r\n    return <Navigate to={to} replace />;\r\n  }\r\n\r\n  return <>{children}</>;\r\n}\r\n",
+      "__isJSFile": true,
+      "__absFile": "G:/cinema-management/src/wrappers/Auth.tsx"
+    },
+    "5": {
+      "path": "/",
+      "file": "@/layouts/BasicLayout.tsx",
+      "parentId": "3",
+      "id": "5",
+      "absPath": "/",
+      "__content": "import {\r\n  BarChartOutlined,\r\n  CalendarOutlined,\r\n  CoffeeOutlined,\r\n  VideoCameraOutlined,\r\n  HomeOutlined,\r\n  LogoutOutlined,\r\n  ShoppingCartOutlined,\r\n  TeamOutlined,\r\n  UserOutlined,\r\n} from '@ant-design/icons';\r\nimport { Avatar, Button, Dropdown, Layout, Menu, Space, Tag, theme } from 'antd';\r\nimport { Outlet, useLocation, useNavigate } from 'umi';\r\nimport { useMemo } from 'react';\r\nimport { useAppDispatch, useAppSelector } from '@/hooks';\r\nimport { logout } from '@/store/slices/authSlice';\r\n\r\nconst { Header, Content } = Layout;\r\n\r\nexport default function BasicLayout() {\r\n  const nav = useNavigate();\r\n  const loc = useLocation();\r\n  const dispatch = useAppDispatch();\r\n  const { user } = useAppSelector((s) => s.auth);\r\n  const {\r\n    token: { colorBgContainer, borderRadiusLG },\r\n  } = theme.useToken();\r\n\r\n  const menuItems = useMemo(() => {\r\n    const base = [\r\n      { key: '/scheduling', icon: <CalendarOutlined />, label: 'Lên lịch chiếu' },\r\n      { key: '/tickets', icon: <ShoppingCartOutlined />, label: 'Bán vé' },\r\n      { key: '/concessions', icon: <CoffeeOutlined />, label: 'Bán đồ ăn' },\r\n      { key: '/stats', icon: <BarChartOutlined />, label: 'Thống kê doanh thu' },\r\n    ];\r\n    if (user?.role === 'admin') {\r\n      base.push(\r\n        { type: 'divider' as const, key: 'div-admin' },\r\n        { key: '/admin/cinemas', icon: <HomeOutlined />, label: 'Quản lý rạp' },\r\n        { key: '/admin/movies', icon: <VideoCameraOutlined />, label: 'Quản lý phim' },\r\n      );\r\n    }\r\n    return base;\r\n  }, [user?.role]);\r\n\r\n  const selected = useMemo(() => {\r\n    const p = loc.pathname;\r\n    if (p.startsWith('/admin/cinemas')) return ['/admin/cinemas'];\r\n    if (p.startsWith('/admin/movies')) return ['/admin/movies'];\r\n    return [p];\r\n  }, [loc.pathname]);\r\n\r\n  return (\r\n    <Layout style={{ minHeight: '100vh' }}>\r\n      <Header\r\n        className=\"cinema-navbar\"\r\n        style={{\r\n          position: 'sticky',\r\n          top: 0,\r\n          zIndex: 100,\r\n          display: 'flex',\r\n          alignItems: 'center',\r\n          padding: '0 20px',\r\n          gap: 12,\r\n          background: 'linear-gradient(90deg, #001529 0%, #003a8c 55%, #1677ff 100%)',\r\n          boxShadow: '0 2px 8px rgba(0,0,0,.15)',\r\n        }}\r\n      >\r\n        <Space\r\n          align=\"center\"\r\n          style={{ color: '#fff', fontWeight: 700, fontSize: 16, marginRight: 8, flexShrink: 0 }}\r\n        >\r\n          <TeamOutlined />\r\n          Cinema Manager\r\n        </Space>\r\n        <Menu\r\n          theme=\"dark\"\r\n          mode=\"horizontal\"\r\n          selectable\r\n          selectedKeys={selected}\r\n          items={menuItems}\r\n          onClick={({ key }) => nav(key)}\r\n          style={{\r\n            flex: 1,\r\n            minWidth: 0,\r\n            borderBottom: 'none',\r\n            background: 'transparent',\r\n            lineHeight: '64px',\r\n          }}\r\n        />\r\n        <Dropdown\r\n          menu={{\r\n            items: [\r\n              {\r\n                key: 'out',\r\n                icon: <LogoutOutlined />,\r\n                label: 'Đăng xuất',\r\n                onClick: () => {\r\n                  dispatch(logout());\r\n                  nav('/login', { replace: true });\r\n                },\r\n              },\r\n            ],\r\n          }}\r\n          placement=\"bottomRight\"\r\n        >\r\n          <Button type=\"text\" style={{ color: '#fff', height: 48 }}>\r\n            <Space>\r\n              <Avatar size=\"small\" icon={<UserOutlined />} style={{ background: '#1677ff' }} />\r\n              <span style={{ maxWidth: 120, overflow: 'hidden', textOverflow: 'ellipsis' }}>\r\n                {user?.username}\r\n              </span>\r\n              <Tag color={user?.role === 'admin' ? 'gold' : 'cyan'} style={{ margin: 0 }}>\r\n                {user?.role === 'admin' ? 'Admin' : 'Nhân viên'}\r\n              </Tag>\r\n            </Space>\r\n          </Button>\r\n        </Dropdown>\r\n      </Header>\r\n      <Content style={{ margin: 20 }}>\r\n        <div\r\n          style={{\r\n            padding: 24,\r\n            minHeight: 360,\r\n            background: colorBgContainer,\r\n            borderRadius: borderRadiusLG,\r\n            boxShadow: '0 1px 2px rgba(0,0,0,.03)',\r\n          }}\r\n        >\r\n          <Outlet />\r\n        </div>\r\n      </Content>\r\n    </Layout>\r\n  );\r\n}\r\n",
+      "__isJSFile": true,
+      "__absFile": "G:/cinema-management/src/layouts/BasicLayout.tsx"
+    },
+    "6": {
+      "path": "/",
+      "redirect": "/scheduling",
+      "parentId": "5",
+      "id": "6",
+      "absPath": "/"
+    },
+    "7": {
+      "path": "/scheduling",
+      "name": "Lên lịch chiếu",
+      "file": "@/pages/Scheduling.tsx",
+      "parentId": "5",
+      "id": "7",
+      "absPath": "/scheduling",
+      "__content": "import { useEffect, useMemo, useState } from 'react';\r\nimport {\r\n  Alert,\r\n  Button,\r\n  DatePicker,\r\n  Form,\r\n  InputNumber,\r\n  Modal,\r\n  Select,\r\n  Space,\r\n  Table,\r\n  Typography,\r\n  message,\r\n} from 'antd';\r\nimport dayjs from 'dayjs';\r\nimport { useAppDispatch, useAppSelector } from '@/hooks';\r\nimport { createShowtime, fetchAll, updateSeatPrices } from '@/store/slices/cinemaSlice';\r\nimport type { Showtime } from '@/store/slices/cinemaSlice';\r\n\r\nfunction seatLabels(count: number) {\r\n  const perRow = 10;\r\n  const seats: string[] = [];\r\n  let n = 0;\r\n  for (let r = 0; n < count; r += 1) {\r\n    const letter = String.fromCharCode(65 + r);\r\n    for (let c = 1; c <= perRow && n < count; c += 1) {\r\n      seats.push(`${letter}${c}`);\r\n      n += 1;\r\n    }\r\n  }\r\n  return seats;\r\n}\r\n\r\nexport default function SchedulingPage() {\r\n  const dispatch = useAppDispatch();\r\n  const { cinemas, rooms, movies, showtimes, loading, error } = useAppSelector((s) => s.cinema);\r\n  const [form] = Form.useForm();\r\n  const [pricingOpen, setPricingOpen] = useState(false);\r\n  const [draftShow, setDraftShow] = useState<Showtime | null>(null);\r\n  const [seatPriceForm, setSeatPriceForm] = useState<Record<string, number>>({});\r\n\r\n  useEffect(() => {\r\n    dispatch(fetchAll());\r\n  }, [dispatch]);\r\n\r\n  const roomOptions = useMemo(\r\n    () =>\r\n      rooms.map((r) => {\r\n        const c = cinemas.find((x) => x.id === r.cinemaId);\r\n        return { label: `${c?.name ?? ''} — ${r.code} (${r.seatCount} ghế)`, value: r.id };\r\n      }),\r\n    [rooms, cinemas],\r\n  );\r\n\r\n  const openPricing = (st: Showtime) => {\r\n    setDraftShow(st);\r\n    setSeatPriceForm({ ...st.seatPrices });\r\n    setPricingOpen(true);\r\n  };\r\n\r\n  const onAddShowtime = async () => {\r\n    try {\r\n      const v = await form.validateFields();\r\n      const startAt = (v.startAt as dayjs.Dayjs).toISOString();\r\n      const res = await dispatch(\r\n        createShowtime({\r\n          movieId: v.movieId,\r\n          roomId: v.roomId,\r\n          startAt,\r\n          defaultPrice: v.defaultPrice,\r\n          seatPrices: {},\r\n        }),\r\n      ).unwrap();\r\n      message.success('Đã tạo suất chiếu');\r\n      openPricing(res);\r\n      form.resetFields(['startAt']);\r\n    } catch (e: unknown) {\r\n      const err = e as { message?: string };\r\n      message.error(err?.message || 'Không thể tạo suất (kiểm tra trùng giờ / API)');\r\n    }\r\n  };\r\n\r\n  const onConfirmPricing = async () => {\r\n    if (!draftShow) return;\r\n    try {\r\n      await dispatch(\r\n        updateSeatPrices({ id: draftShow.id, seatPrices: seatPriceForm }),\r\n      ).unwrap();\r\n      message.success('Đã lưu giá vé theo ghế');\r\n      setPricingOpen(false);\r\n      setDraftShow(null);\r\n    } catch {\r\n      message.error('Lưu giá thất bại');\r\n    }\r\n  };\r\n\r\n  const draftRoom = draftShow ? rooms.find((r) => r.id === draftShow.roomId) : undefined;\r\n  const seatKeys = draftRoom ? seatLabels(draftRoom.seatCount) : [];\r\n\r\n  const columns = [\r\n    { title: 'Phim', dataIndex: 'movieTitle', key: 'm' },\r\n    { title: 'Phòng', dataIndex: 'roomLabel', key: 'r' },\r\n    { title: 'Giờ chiếu', dataIndex: 'start', key: 't' },\r\n    { title: 'Giá mặc định', dataIndex: 'def', key: 'd' },\r\n    {\r\n      title: '',\r\n      key: 'act',\r\n      render: (_: unknown, row: { raw: Showtime }) => (\r\n        <Button type=\"link\" onClick={() => openPricing(row.raw)}>\r\n          Sửa giá ghế\r\n        </Button>\r\n      ),\r\n    },\r\n  ];\r\n\r\n  const tableData = [...showtimes]\r\n    .sort((a, b) => new Date(a.startAt).getTime() - new Date(b.startAt).getTime())\r\n    .map((s) => {\r\n      const mv = movies.find((m) => m.id === s.movieId);\r\n      const rm = rooms.find((r) => r.id === s.roomId);\r\n      return {\r\n        key: s.id,\r\n        movieTitle: mv?.title,\r\n        roomLabel: rm ? `${rm.code} — ${rm.features}` : s.roomId,\r\n        start: dayjs(s.startAt).format('DD/MM/YYYY HH:mm'),\r\n        def: `${s.defaultPrice.toLocaleString('vi-VN')} ₫`,\r\n        raw: s,\r\n      };\r\n    });\r\n\r\n  return (\r\n    <Space direction=\"vertical\" size=\"large\" style={{ width: '100%' }}>\r\n      <Typography.Title level={4} style={{ marginTop: 0 }}>\r\n        Lên lịch suất chiếu mới\r\n      </Typography.Title>\r\n      {error ? <Alert type=\"error\" message={error} /> : null}\r\n      <Form\r\n        form={form}\r\n        layout=\"vertical\"\r\n        style={{ maxWidth: 520 }}\r\n        initialValues={{ defaultPrice: 90000 }}\r\n      >\r\n        <Form.Item name=\"movieId\" label=\"Phim\" rules={[{ required: true }]}>\r\n          <Select\r\n            showSearch\r\n            optionFilterProp=\"label\"\r\n            options={movies.map((m) => ({ label: m.title, value: m.id }))}\r\n            placeholder=\"Chọn phim\"\r\n          />\r\n        </Form.Item>\r\n        <Form.Item name=\"roomId\" label=\"Phòng chiếu\" rules={[{ required: true }]}>\r\n          <Select options={roomOptions} placeholder=\"Chọn phòng\" />\r\n        </Form.Item>\r\n        <Form.Item name=\"startAt\" label=\"Thời gian chiếu\" rules={[{ required: true }]}>\r\n          <DatePicker showTime format=\"DD/MM/YYYY HH:mm\" style={{ width: '100%' }} />\r\n        </Form.Item>\r\n        <Form.Item name=\"defaultPrice\" label=\"Giá vé mặc định (áp dụng mọi ghế nếu chưa tùy chỉnh)\" rules={[{ required: true }]}>\r\n          <InputNumber min={0} style={{ width: '100%' }} addonAfter=\"₫\" />\r\n        </Form.Item>\r\n        <Button type=\"primary\" onClick={onAddShowtime} loading={loading}>\r\n          Thêm suất chiếu\r\n        </Button>\r\n      </Form>\r\n\r\n      <Typography.Title level={5}>Suất chiếu đã lên lịch</Typography.Title>\r\n      <Table columns={columns} dataSource={tableData} pagination={{ pageSize: 8 }} />\r\n\r\n      <Modal\r\n        title=\"Định giá vé theo ghế\"\r\n        open={pricingOpen}\r\n        onCancel={() => {\r\n          setPricingOpen(false);\r\n          setDraftShow(null);\r\n        }}\r\n        width={720}\r\n        onOk={onConfirmPricing}\r\n        okText=\"Xác nhận lưu\"\r\n      >\r\n        <Typography.Paragraph type=\"secondary\">\r\n          Giá mặc định suất: {draftShow?.defaultPrice.toLocaleString('vi-VN')} ₫ — chỉnh từng ghế nếu cần.\r\n        </Typography.Paragraph>\r\n        <div\r\n          style={{\r\n            display: 'grid',\r\n            gridTemplateColumns: 'repeat(auto-fill, minmax(140px, 1fr))',\r\n            gap: 8,\r\n            maxHeight: 420,\r\n            overflow: 'auto',\r\n          }}\r\n        >\r\n          {seatKeys.map((seat) => (\r\n            <div key={seat}>\r\n              <div style={{ fontSize: 12, marginBottom: 4 }}>{seat}</div>\r\n              <InputNumber\r\n                min={0}\r\n                style={{ width: '100%' }}\r\n                value={seatPriceForm[seat]}\r\n                onChange={(v) =>\r\n                  setSeatPriceForm((prev) => ({\r\n                    ...prev,\r\n                    [seat]: Number(v ?? 0),\r\n                  }))\r\n                }\r\n              />\r\n            </div>\r\n          ))}\r\n        </div>\r\n      </Modal>\r\n    </Space>\r\n  );\r\n}\r\n",
+      "__isJSFile": true,
+      "__absFile": "G:/cinema-management/src/pages/Scheduling.tsx"
+    },
+    "8": {
+      "path": "/tickets",
+      "name": "Bán vé",
+      "file": "@/pages/TicketSales.tsx",
+      "parentId": "5",
+      "id": "8",
+      "absPath": "/tickets",
+      "__content": "import { useEffect, useMemo, useState } from 'react';\r\nimport {\r\n  Button,\r\n  Card,\r\n  Col,\r\n  Collapse,\r\n  Form,\r\n  Input,\r\n  InputNumber,\r\n  Modal,\r\n  Row,\r\n  Select,\r\n  Space,\r\n  Table,\r\n  Typography,\r\n  message,\r\n} from 'antd';\r\nimport dayjs from 'dayjs';\r\nimport { useAppDispatch, useAppSelector } from '@/hooks';\r\nimport { fetchAll, sellTickets } from '@/store/slices/cinemaSlice';\r\nimport type { ConcessionItem, TicketInvoice, TicketInvoiceItem } from '@/store/slices/cinemaSlice';\r\nimport { printStyledHtml } from '@/utils/printInvoice';\r\nimport { buildTicketInvoiceBody } from '@/utils/ticketInvoicePrint';\r\n\r\nfunction seatLabels(count: number) {\r\n  const perRow = 10;\r\n  const seats: string[] = [];\r\n  let n = 0;\r\n  for (let r = 0; n < count; r += 1) {\r\n    const letter = String.fromCharCode(65 + r);\r\n    for (let c = 1; c <= perRow && n < count; c += 1) {\r\n      seats.push(`${letter}${c}`);\r\n      n += 1;\r\n    }\r\n  }\r\n  return seats;\r\n}\r\n\r\ntype FoodCartLine = {\r\n  key: string;\r\n  itemId: string;\r\n  code: string;\r\n  name: string;\r\n  sizeLabel: string;\r\n  unitPrice: number;\r\n  quantity: number;\r\n  lineTotal: number;\r\n};\r\n\r\nexport default function TicketSalesPage() {\r\n  const dispatch = useAppDispatch();\r\n  const { rooms, movies, showtimes, concessions, loading } = useAppSelector((s) => s.cinema);\r\n  const [filterMode, setFilterMode] = useState<'room' | 'movie'>('movie');\r\n  const [roomId, setRoomId] = useState<string | undefined>();\r\n  const [movieId, setMovieId] = useState<string | undefined>();\r\n  const [showtimeId, setShowtimeId] = useState<string | undefined>();\r\n  const [picked, setPicked] = useState<string[]>([]);\r\n  const [customerName, setCustomerName] = useState('');\r\n  const [discounts, setDiscounts] = useState<Record<string, string>>({});\r\n  const [foodCart, setFoodCart] = useState<FoodCartLine[]>([]);\r\n  const [addItemId, setAddItemId] = useState<string | undefined>();\r\n  const [addSize, setAddSize] = useState<string | undefined>();\r\n  const [addQty, setAddQty] = useState(1);\r\n  const [invoiceOpen, setInvoiceOpen] = useState(false);\r\n  const [lastInvoice, setLastInvoice] = useState<TicketInvoice | null>(null);\r\n\r\n  useEffect(() => {\r\n    dispatch(fetchAll());\r\n  }, [dispatch]);\r\n\r\n  const filteredShowtimes = useMemo(() => {\r\n    let list = [...showtimes].sort(\r\n      (a, b) => new Date(a.startAt).getTime() - new Date(b.startAt).getTime(),\r\n    );\r\n    if (filterMode === 'room' && roomId) list = list.filter((s) => s.roomId === roomId);\r\n    if (filterMode === 'movie' && movieId) list = list.filter((s) => s.movieId === movieId);\r\n    return list;\r\n  }, [showtimes, filterMode, roomId, movieId]);\r\n\r\n  const activeShow = showtimes.find((s) => s.id === showtimeId);\r\n  const activeRoom = activeShow ? rooms.find((r) => r.id === activeShow.roomId) : undefined;\r\n  const activeMovie = activeShow ? movies.find((m) => m.id === activeShow.movieId) : undefined;\r\n\r\n  const allSeats = activeRoom ? seatLabels(activeRoom.seatCount) : [];\r\n  const sold = new Set(activeShow?.soldSeats ?? []);\r\n\r\n  const addPickItem = concessions.find((c) => c.id === addItemId);\r\n  const addSizes = addPickItem?.sizes ?? [];\r\n\r\n  const addFoodToCart = () => {\r\n    if (!addItemId || !addSize) {\r\n      message.warning('Chọn mặt hàng và kích thước');\r\n      return;\r\n    }\r\n    const item = concessions.find((c) => c.id === addItemId);\r\n    if (!item) return;\r\n    const sz = item.sizes.find((s) => s.label === addSize);\r\n    if (!sz) return;\r\n    const qty = Math.max(1, addQty);\r\n    const line: FoodCartLine = {\r\n      key: `${addItemId}_${addSize}_${Date.now()}`,\r\n      itemId: item.id,\r\n      code: item.code,\r\n      name: item.name,\r\n      sizeLabel: addSize,\r\n      unitPrice: sz.price,\r\n      quantity: qty,\r\n      lineTotal: sz.price * qty,\r\n    };\r\n    setFoodCart((c) => [...c, line]);\r\n    message.success('Đã thêm vào giỏ kèm vé');\r\n  };\r\n\r\n  const toggleSeat = (seat: string) => {\r\n    if (sold.has(seat)) return;\r\n    setPicked((prev) => (prev.includes(seat) ? prev.filter((s) => s !== seat) : [...prev, seat]));\r\n  };\r\n\r\n  const onPay = async () => {\r\n    if (!showtimeId || picked.length === 0) {\r\n      message.warning('Chọn suất chiếu và ít nhất một ghế trống');\r\n      return;\r\n    }\r\n    try {\r\n      const res = await dispatch(\r\n        sellTickets({\r\n          showtimeId,\r\n          seats: picked,\r\n          discounts,\r\n          customerName: customerName || undefined,\r\n          foodLines:\r\n            foodCart.length > 0\r\n              ? foodCart.map((f) => ({\r\n                  itemId: f.itemId,\r\n                  sizeLabel: f.sizeLabel,\r\n                  quantity: f.quantity,\r\n                }))\r\n              : undefined,\r\n        }),\r\n      ).unwrap();\r\n      setLastInvoice(res.invoice as TicketInvoice);\r\n      setInvoiceOpen(true);\r\n      setPicked([]);\r\n      setFoodCart([]);\r\n      message.success('Thanh toán thành công');\r\n    } catch (e: unknown) {\r\n      const err = e as { message?: string };\r\n      message.error(err?.message || 'Không thể bán vé');\r\n    }\r\n  };\r\n\r\n  const doPrint = () => {\r\n    if (!lastInvoice) return;\r\n    printStyledHtml(`Hóa đơn ${lastInvoice.id}`, buildTicketInvoiceBody(lastInvoice));\r\n  };\r\n\r\n  const preview = lastInvoice ? (\r\n    <div style={{ maxHeight: '55vh', overflow: 'auto' }}>\r\n      <Typography.Title level={5} style={{ marginTop: 0 }}>\r\n        {lastInvoice.id}\r\n      </Typography.Title>\r\n      <Typography.Text type=\"secondary\">\r\n        {new Date(lastInvoice.paidAt).toLocaleString('vi-VN')}\r\n        {lastInvoice.customerName ? ` · Khách: ${lastInvoice.customerName}` : ''}\r\n      </Typography.Text>\r\n      <Table\r\n        size=\"small\"\r\n        style={{ marginTop: 12 }}\r\n        pagination={false}\r\n        dataSource={lastInvoice.items.map((it, i) => ({ ...it, key: String(i) }))}\r\n        columns={[\r\n          {\r\n            title: 'Nội dung',\r\n            render: (_, r: TicketInvoiceItem & { key: string }) =>\r\n              r.kind === 'ticket'\r\n                ? `${r.movieTitle} · ${r.roomName} · Ghế ${r.seat}`\r\n                : `${r.name} (${r.size}) × ${r.qty}`,\r\n          },\r\n          {\r\n            title: 'Ưu đãi',\r\n            width: 90,\r\n            render: (_, r: TicketInvoiceItem & { key: string }) => r.discount ?? '—',\r\n          },\r\n          {\r\n            title: 'Giá',\r\n            width: 110,\r\n            align: 'right' as const,\r\n            render: (_, r: TicketInvoiceItem & { key: string }) =>\r\n              r.kind === 'ticket'\r\n                ? `${(r.price ?? 0).toLocaleString('vi-VN')} ₫`\r\n                : `${r.lineTotal.toLocaleString('vi-VN')} ₫`,\r\n          },\r\n        ]}\r\n      />\r\n      <Typography.Title level={4} style={{ textAlign: 'right', marginTop: 16 }}>\r\n        Tổng: {lastInvoice.total.toLocaleString('vi-VN')} ₫\r\n      </Typography.Title>\r\n    </div>\r\n  ) : null;\r\n\r\n  return (\r\n    <Space direction=\"vertical\" size=\"large\" style={{ width: '100%' }}>\r\n      <Typography.Title level={4} style={{ marginTop: 0 }}>\r\n        Bán vé xem phim\r\n      </Typography.Title>\r\n\r\n      <Space wrap>\r\n        <Select\r\n          style={{ width: 200 }}\r\n          value={filterMode}\r\n          onChange={(v) => {\r\n            setFilterMode(v);\r\n            setShowtimeId(undefined);\r\n            setPicked([]);\r\n          }}\r\n          options={[\r\n            { label: 'Lọc theo phim', value: 'movie' },\r\n            { label: 'Lọc theo phòng', value: 'room' },\r\n          ]}\r\n        />\r\n        {filterMode === 'movie' ? (\r\n          <Select\r\n            allowClear\r\n            placeholder=\"Chọn phim\"\r\n            style={{ minWidth: 260 }}\r\n            options={movies.map((m) => ({ label: m.title, value: m.id }))}\r\n            value={movieId}\r\n            onChange={(v) => {\r\n              setMovieId(v);\r\n              setShowtimeId(undefined);\r\n              setPicked([]);\r\n            }}\r\n          />\r\n        ) : (\r\n          <Select\r\n            allowClear\r\n            placeholder=\"Chọn phòng\"\r\n            style={{ minWidth: 260 }}\r\n            options={rooms.map((r) => ({ label: r.code, value: r.id }))}\r\n            value={roomId}\r\n            onChange={(v) => {\r\n              setRoomId(v);\r\n              setShowtimeId(undefined);\r\n              setPicked([]);\r\n            }}\r\n          />\r\n        )}\r\n        <Select\r\n          placeholder=\"Chọn khung giờ chiếu\"\r\n          style={{ minWidth: 320 }}\r\n          value={showtimeId}\r\n          onChange={(v) => {\r\n            setShowtimeId(v);\r\n            setPicked([]);\r\n          }}\r\n          options={filteredShowtimes.map((s) => {\r\n            const mv = movies.find((m) => m.id === s.movieId);\r\n            const rm = rooms.find((r) => r.id === s.roomId);\r\n            return {\r\n              value: s.id,\r\n              label: `${mv?.title ?? ''} — ${rm?.code ?? ''} — ${dayjs(s.startAt).format('DD/MM/YYYY HH:mm')}`,\r\n            };\r\n          })}\r\n        />\r\n      </Space>\r\n\r\n      {activeShow && activeRoom && activeMovie ? (\r\n        <Card title={`Chọn ghế trống — ${activeRoom.code}`}>\r\n          <Typography.Paragraph type=\"secondary\">\r\n            Phim: <strong>{activeMovie.title}</strong> — Giờ:{' '}\r\n            <strong>{dayjs(activeShow.startAt).format('DD/MM/YYYY HH:mm')}</strong>\r\n          </Typography.Paragraph>\r\n          <div\r\n            style={{\r\n              display: 'grid',\r\n              gridTemplateColumns: 'repeat(auto-fill, minmax(52px, 1fr))',\r\n              gap: 8,\r\n              maxWidth: 720,\r\n            }}\r\n          >\r\n            {allSeats.map((seat) => {\r\n              const taken = sold.has(seat);\r\n              const selected = picked.includes(seat);\r\n              return (\r\n                <Button\r\n                  key={seat}\r\n                  size=\"small\"\r\n                  disabled={taken}\r\n                  type={selected ? 'primary' : 'default'}\r\n                  danger={taken}\r\n                  onClick={() => toggleSeat(seat)}\r\n                >\r\n                  {seat}\r\n                </Button>\r\n              );\r\n            })}\r\n          </div>\r\n          <Typography.Paragraph style={{ marginTop: 16 }}>\r\n            Ghế đã chọn: {picked.length ? picked.join(', ') : '—'}\r\n          </Typography.Paragraph>\r\n          <Form layout=\"vertical\" style={{ maxWidth: 400 }}>\r\n            <Form.Item label=\"Tên khách (tuỳ chọn)\">\r\n              <Input value={customerName} onChange={(e) => setCustomerName(e.target.value)} />\r\n            </Form.Item>\r\n            {picked.map((seat) => (\r\n              <Form.Item key={seat} label={`Ưu đãi ghế ${seat} (vd: 10% hoặc số tiền giảm)`}>\r\n                <Input\r\n                  value={discounts[seat] ?? ''}\r\n                  onChange={(e) =>\r\n                    setDiscounts((d) => ({\r\n                      ...d,\r\n                      [seat]: e.target.value,\r\n                    }))\r\n                  }\r\n                />\r\n              </Form.Item>\r\n            ))}\r\n          </Form>\r\n\r\n          <Collapse\r\n            style={{ maxWidth: 720, marginBottom: 16 }}\r\n            items={[\r\n              {\r\n                key: 'food',\r\n                label: 'Mua kèm đồ ăn / nước (cùng hóa đơn vé)',\r\n                children: (\r\n                  <Space direction=\"vertical\" style={{ width: '100%' }}>\r\n                    <Row gutter={8}>\r\n                      <Col xs={24} sm={10}>\r\n                        <Select\r\n                          allowClear\r\n                          placeholder=\"Mặt hàng\"\r\n                          style={{ width: '100%' }}\r\n                          value={addItemId}\r\n                          onChange={(v) => {\r\n                            setAddItemId(v);\r\n                            const it = concessions.find((c) => c.id === v) as ConcessionItem | undefined;\r\n                            setAddSize(it?.sizes[0]?.label);\r\n                          }}\r\n                          options={concessions.map((c) => ({ label: `${c.code} — ${c.name}`, value: c.id }))}\r\n                        />\r\n                      </Col>\r\n                      <Col xs={24} sm={8}>\r\n                        <Select\r\n                          placeholder=\"Size\"\r\n                          style={{ width: '100%' }}\r\n                          value={addSize}\r\n                          onChange={setAddSize}\r\n                          options={addSizes.map((s) => ({\r\n                            label: `${s.label} (${s.price.toLocaleString('vi-VN')} ₫)`,\r\n                            value: s.label,\r\n                          }))}\r\n                        />\r\n                      </Col>\r\n                      <Col xs={24} sm={4}>\r\n                        <InputNumber min={1} value={addQty} onChange={(v) => setAddQty(Number(v) || 1)} style={{ width: '100%' }} />\r\n                      </Col>\r\n                      <Col xs={24} sm={2}>\r\n                        <Button type=\"primary\" onClick={addFoodToCart} block>\r\n                          Thêm\r\n                        </Button>\r\n                      </Col>\r\n                    </Row>\r\n                    <Table<FoodCartLine>\r\n                      size=\"small\"\r\n                      rowKey=\"key\"\r\n                      pagination={false}\r\n                      dataSource={foodCart}\r\n                      columns={[\r\n                        { title: 'Mã', dataIndex: 'code', width: 72 },\r\n                        { title: 'Tên', dataIndex: 'name' },\r\n                        { title: 'Size', dataIndex: 'sizeLabel', width: 80 },\r\n                        { title: 'SL', dataIndex: 'quantity', width: 50 },\r\n                        {\r\n                          title: 'Tiền',\r\n                          dataIndex: 'lineTotal',\r\n                          width: 100,\r\n                          render: (v: number) => `${v.toLocaleString('vi-VN')} ₫`,\r\n                        },\r\n                        {\r\n                          title: '',\r\n                          width: 64,\r\n                          render: (_, row) => (\r\n                            <Button type=\"link\" danger size=\"small\" onClick={() => setFoodCart((c) => c.filter((x) => x.key !== row.key))}>\r\n                              Xóa\r\n                            </Button>\r\n                          ),\r\n                        },\r\n                      ]}\r\n                    />\r\n                  </Space>\r\n                ),\r\n              },\r\n            ]}\r\n          />\r\n\r\n          <Button type=\"primary\" size=\"large\" onClick={onPay} loading={loading}>\r\n            Thanh toán & in hóa đơn\r\n          </Button>\r\n        </Card>\r\n      ) : (\r\n        <Typography.Text type=\"secondary\">Chọn đủ bộ lọc và suất chiếu để hiển thị sơ đồ ghế.</Typography.Text>\r\n      )}\r\n\r\n      <Modal\r\n        open={invoiceOpen}\r\n        title=\"Hóa đơn\"\r\n        onCancel={() => setInvoiceOpen(false)}\r\n        width={620}\r\n        footer={[\r\n          <Button key=\"close\" onClick={() => setInvoiceOpen(false)}>\r\n            Đóng\r\n          </Button>,\r\n          <Button key=\"print\" type=\"primary\" onClick={doPrint}>\r\n            In hóa đơn (định dạng đẹp)\r\n          </Button>,\r\n        ]}\r\n      >\r\n        {preview}\r\n      </Modal>\r\n    </Space>\r\n  );\r\n}\r\n",
+      "__isJSFile": true,
+      "__absFile": "G:/cinema-management/src/pages/TicketSales.tsx"
+    },
+    "9": {
+      "path": "/concessions",
+      "name": "Bán đồ ăn",
+      "file": "@/pages/Concessions.tsx",
+      "parentId": "5",
+      "id": "9",
+      "absPath": "/concessions",
+      "__content": "import { useEffect, useMemo, useState } from 'react';\r\nimport {\r\n  Button,\r\n  Input,\r\n  InputNumber,\r\n  Modal,\r\n  Radio,\r\n  Space,\r\n  Table,\r\n  Typography,\r\n  message,\r\n} from 'antd';\r\nimport { useAppDispatch, useAppSelector } from '@/hooks';\r\nimport { fetchAll, sellFood } from '@/store/slices/cinemaSlice';\r\nimport type { ConcessionItem, InvoiceFood } from '@/store/slices/cinemaSlice';\r\nimport { printStyledHtml } from '@/utils/printInvoice';\r\nimport { buildFoodInvoiceBody } from '@/utils/ticketInvoicePrint';\r\n\r\ntype CartLine = {\r\n  key: string;\r\n  itemId: string;\r\n  name: string;\r\n  code: string;\r\n  sizeLabel: string;\r\n  unitPrice: number;\r\n  quantity: number;\r\n  discount: string;\r\n  lineTotal: number;\r\n};\r\n\r\nexport default function ConcessionsPage() {\r\n  const dispatch = useAppDispatch();\r\n  const { concessions, loading } = useAppSelector((s) => s.cinema);\r\n  const [keyword, setKeyword] = useState('');\r\n  const [searching, setSearching] = useState(false);\r\n  const [hits, setHits] = useState<ConcessionItem[]>([]);\r\n  const [pickItem, setPickItem] = useState<ConcessionItem | null>(null);\r\n  const [size, setSize] = useState<string | undefined>();\r\n  const [qty, setQty] = useState(1);\r\n  const [cart, setCart] = useState<CartLine[]>([]);\r\n  const [invoiceOpen, setInvoiceOpen] = useState(false);\r\n  const [invoice, setInvoice] = useState<InvoiceFood | null>(null);\r\n\r\n  useEffect(() => {\r\n    dispatch(fetchAll());\r\n  }, [dispatch]);\r\n\r\n  const onSearch = () => {\r\n    setSearching(true);\r\n    const k = keyword.trim().toLowerCase();\r\n    const list = concessions.filter(\r\n      (c) =>\r\n        !k ||\r\n        c.name.toLowerCase().includes(k) ||\r\n        c.code.toLowerCase().includes(k),\r\n    );\r\n    setHits(list);\r\n    setSearching(false);\r\n    if (!list.length) message.info('Không có mặt hàng phù hợp');\r\n  };\r\n\r\n  const addToCart = () => {\r\n    if (!pickItem || !size) {\r\n      message.warning('Chọn mặt hàng và kích thước');\r\n      return;\r\n    }\r\n    const sz = pickItem.sizes.find((s) => s.label === size);\r\n    if (!sz) return;\r\n    const lineTotal = sz.price * qty;\r\n    const line: CartLine = {\r\n      key: `${pickItem.id}_${size}_${Date.now()}`,\r\n      itemId: pickItem.id,\r\n      name: pickItem.name,\r\n      code: pickItem.code,\r\n      sizeLabel: size,\r\n      unitPrice: sz.price,\r\n      quantity: qty,\r\n      discount: '—',\r\n      lineTotal,\r\n    };\r\n    setCart((c) => [...c, line]);\r\n    setPickItem(null);\r\n    setSize(undefined);\r\n    setQty(1);\r\n    message.success('Đã thêm vào giỏ');\r\n  };\r\n\r\n  const cartTotal = useMemo(() => cart.reduce((s, l) => s + l.lineTotal, 0), [cart]);\r\n\r\n  const onCheckout = async () => {\r\n    if (!cart.length) {\r\n      message.warning('Giỏ hàng trống');\r\n      return;\r\n    }\r\n    try {\r\n      const res = await dispatch(\r\n        sellFood({\r\n          lines: cart.map((l) => ({\r\n            itemId: l.itemId,\r\n            sizeLabel: l.sizeLabel,\r\n            quantity: l.quantity,\r\n            discount: l.discount === '—' ? '' : l.discount,\r\n          })),\r\n        }),\r\n      ).unwrap();\r\n      setInvoice(res.invoice);\r\n      setInvoiceOpen(true);\r\n      setCart([]);\r\n      message.success('Thanh toán thành công');\r\n    } catch (e: unknown) {\r\n      const err = e as { message?: string };\r\n      message.error(err?.message || 'Thanh toán thất bại');\r\n    }\r\n  };\r\n\r\n  return (\r\n    <Space direction=\"vertical\" size=\"large\" style={{ width: '100%' }}>\r\n      <Typography.Title level={4} style={{ marginTop: 0 }}>\r\n        Bán dịch vụ đồ ăn / nước\r\n      </Typography.Title>\r\n\r\n      <Space.Compact style={{ maxWidth: 480 }}>\r\n        <Input\r\n          placeholder=\"Nhập tên hoặc mã mặt hàng\"\r\n          value={keyword}\r\n          onChange={(e) => setKeyword(e.target.value)}\r\n          onPressEnter={onSearch}\r\n        />\r\n        <Button type=\"primary\" onClick={onSearch} loading={searching}>\r\n          Tìm kiếm\r\n        </Button>\r\n      </Space.Compact>\r\n\r\n      <Typography.Title level={5}>Kết quả</Typography.Title>\r\n      <Table\r\n        size=\"small\"\r\n        rowKey=\"id\"\r\n        dataSource={hits}\r\n        pagination={false}\r\n        onRow={(record) => ({\r\n          onClick: () => {\r\n            setPickItem(record);\r\n            setSize(record.sizes[0]?.label);\r\n            setQty(1);\r\n          },\r\n        })}\r\n        columns={[\r\n          { title: 'Mã', dataIndex: 'code', width: 90 },\r\n          { title: 'Tên', dataIndex: 'name' },\r\n          {\r\n            title: 'Kích thước / giá',\r\n            render: (_, r: ConcessionItem) =>\r\n              r.sizes.map((s) => `${s.label}: ${s.price.toLocaleString('vi-VN')} ₫`).join(' | '),\r\n          },\r\n        ]}\r\n      />\r\n\r\n      <Modal\r\n        title={pickItem ? pickItem.name : 'Chọn mặt hàng'}\r\n        open={!!pickItem}\r\n        onCancel={() => setPickItem(null)}\r\n        onOk={addToCart}\r\n        okText=\"OK\"\r\n      >\r\n        {pickItem ? (\r\n          <Space direction=\"vertical\">\r\n            <Typography.Text>Kích thước</Typography.Text>\r\n            <Radio.Group value={size} onChange={(e) => setSize(e.target.value)}>\r\n              {pickItem.sizes.map((s) => (\r\n                <Radio key={s.label} value={s.label}>\r\n                  {s.label} — {s.price.toLocaleString('vi-VN')} ₫\r\n                </Radio>\r\n              ))}\r\n            </Radio.Group>\r\n            <Typography.Text>Số lượng</Typography.Text>\r\n            <InputNumber min={1} value={qty} onChange={(v) => setQty(Number(v) || 1)} />\r\n          </Space>\r\n        ) : null}\r\n      </Modal>\r\n\r\n      <Typography.Title level={5}>Giỏ hàng (hóa đơn tạm)</Typography.Title>\r\n      <Table\r\n        size=\"small\"\r\n        rowKey=\"key\"\r\n        dataSource={cart}\r\n        pagination={false}\r\n        columns={[\r\n          { title: 'Mã', dataIndex: 'code' },\r\n          { title: 'Tên', dataIndex: 'name' },\r\n          { title: 'Kích thước', dataIndex: 'sizeLabel' },\r\n          {\r\n            title: 'Đơn giá',\r\n            dataIndex: 'unitPrice',\r\n            render: (v: number) => `${v.toLocaleString('vi-VN')} ₫`,\r\n          },\r\n          { title: 'SL', dataIndex: 'quantity', width: 60 },\r\n          { title: 'Ưu đãi', dataIndex: 'discount', width: 80 },\r\n          {\r\n            title: 'Thành tiền',\r\n            dataIndex: 'lineTotal',\r\n            render: (v: number) => `${v.toLocaleString('vi-VN')} ₫`,\r\n          },\r\n          {\r\n            title: '',\r\n            render: (_, row) => (\r\n              <Button\r\n                type=\"link\"\r\n                danger\r\n                onClick={() => setCart((c) => c.filter((x) => x.key !== row.key))}\r\n              >\r\n                Xoá\r\n              </Button>\r\n            ),\r\n          },\r\n        ]}\r\n        summary={() => (\r\n          <Table.Summary.Row>\r\n            <Table.Summary.Cell index={0} colSpan={6} align=\"right\">\r\n              <strong>Tổng cộng</strong>\r\n            </Table.Summary.Cell>\r\n            <Table.Summary.Cell index={1}>\r\n              <strong>{cartTotal.toLocaleString('vi-VN')} ₫</strong>\r\n            </Table.Summary.Cell>\r\n          </Table.Summary.Row>\r\n        )}\r\n      />\r\n\r\n      <Button type=\"primary\" size=\"large\" onClick={onCheckout} loading={loading}>\r\n        Thanh toán & in hóa đơn\r\n      </Button>\r\n\r\n      <Modal\r\n        open={invoiceOpen}\r\n        title=\"Hóa đơn đồ ăn\"\r\n        onCancel={() => setInvoiceOpen(false)}\r\n        footer={[\r\n          <Button key=\"c\" onClick={() => setInvoiceOpen(false)}>\r\n            Đóng\r\n          </Button>,\r\n          <Button\r\n            key=\"p\"\r\n            type=\"primary\"\r\n            onClick={() => {\r\n              if (invoice) printStyledHtml(`Hóa đơn ${invoice.id}`, buildFoodInvoiceBody(invoice));\r\n            }}\r\n          >\r\n            In hóa đơn (định dạng đẹp)\r\n          </Button>,\r\n        ]}\r\n        width={640}\r\n      >\r\n        {invoice ? (\r\n          <Table\r\n            size=\"small\"\r\n            pagination={false}\r\n            rowKey={(_, i) => String(i)}\r\n            dataSource={invoice.items}\r\n            columns={[\r\n              { title: 'Mã', dataIndex: 'code', width: 72 },\r\n              { title: 'Tên', dataIndex: 'name' },\r\n              { title: 'Size', dataIndex: 'size', width: 80 },\r\n              {\r\n                title: 'Đơn giá',\r\n                dataIndex: 'unitPrice',\r\n                width: 100,\r\n                render: (v: number) => `${v.toLocaleString('vi-VN')} ₫`,\r\n              },\r\n              { title: 'SL', dataIndex: 'qty', width: 48 },\r\n              { title: 'KM', dataIndex: 'discount', width: 72 },\r\n              {\r\n                title: 'Thành tiền',\r\n                dataIndex: 'lineTotal',\r\n                width: 110,\r\n                align: 'right' as const,\r\n                render: (v: number) => `${v.toLocaleString('vi-VN')} ₫`,\r\n              },\r\n            ]}\r\n            summary={() => (\r\n              <Table.Summary.Row>\r\n                <Table.Summary.Cell index={0} colSpan={6} align=\"right\">\r\n                  <strong>Tổng cộng</strong>\r\n                </Table.Summary.Cell>\r\n                <Table.Summary.Cell index={1}>\r\n                  <strong>{invoice.total.toLocaleString('vi-VN')} ₫</strong>\r\n                </Table.Summary.Cell>\r\n              </Table.Summary.Row>\r\n            )}\r\n          />\r\n        ) : null}\r\n      </Modal>\r\n    </Space>\r\n  );\r\n}\r\n",
+      "__isJSFile": true,
+      "__absFile": "G:/cinema-management/src/pages/Concessions.tsx"
+    },
+    "10": {
+      "path": "/stats",
+      "name": "Thống kê doanh thu",
+      "file": "@/pages/RevenueStats.tsx",
+      "parentId": "5",
+      "id": "10",
+      "absPath": "/stats",
+      "__content": "import { useState } from 'react';\r\nimport { Button, DatePicker, Drawer, Space, Table, Tabs, Typography, message } from 'antd';\r\nimport type { Dayjs } from 'dayjs';\r\nimport dayjs from 'dayjs';\r\nimport api from '@/services/api';\r\n\r\ntype MovieAgg = {\r\n  movieId: string;\r\n  movieTitle: string;\r\n  tickets: number;\r\n  revenue: number;\r\n};\r\n\r\ntype CinemaAgg = {\r\n  cinemaId: string;\r\n  cinemaCode: string;\r\n  cinemaName: string;\r\n  tickets: number;\r\n  revenue: number;\r\n};\r\n\r\ntype ShowAgg = {\r\n  showtimeId: string;\r\n  startAt: string;\r\n  roomId?: string;\r\n  movieTitle?: string;\r\n  tickets: number;\r\n  revenue: number;\r\n};\r\n\r\ntype InvRow = {\r\n  id: string;\r\n  customerName: string;\r\n  paidAt: string;\r\n  ticketCount: number;\r\n  ticketTotal: number;\r\n};\r\n\r\nexport default function RevenueStatsPage() {\r\n  const [range, setRange] = useState<[Dayjs, Dayjs]>([\r\n    dayjs().subtract(30, 'day').startOf('day'),\r\n    dayjs().endOf('day'),\r\n  ]);\r\n  const [tab, setTab] = useState<'movie' | 'cinema'>('movie');\r\n  const [movieRows, setMovieRows] = useState<MovieAgg[]>([]);\r\n  const [cinemaRows, setCinemaRows] = useState<CinemaAgg[]>([]);\r\n  const [loading, setLoading] = useState(false);\r\n\r\n  const [drawerOpen, setDrawerOpen] = useState(false);\r\n  const [drawerTitle, setDrawerTitle] = useState('');\r\n  const [showRows, setShowRows] = useState<ShowAgg[]>([]);\r\n  const [selectedCinemaId, setSelectedCinemaId] = useState<string | null>(null);\r\n\r\n  const [invOpen, setInvOpen] = useState(false);\r\n  const [invRows, setInvRows] = useState<InvRow[]>([]);\r\n  const [invTitle, setInvTitle] = useState('');\r\n\r\n  const fromIso = range[0].toISOString();\r\n  const toIso = range[1].toISOString();\r\n\r\n  const load = async () => {\r\n    setLoading(true);\r\n    try {\r\n      const [mr, cr] = await Promise.all([\r\n        api.get<MovieAgg[]>(`/stats/by-movie?from=${encodeURIComponent(fromIso)}&to=${encodeURIComponent(toIso)}`),\r\n        api.get<CinemaAgg[]>(\r\n          `/stats/by-cinema?from=${encodeURIComponent(fromIso)}&to=${encodeURIComponent(toIso)}`,\r\n        ),\r\n      ]);\r\n      setMovieRows(mr.data);\r\n      setCinemaRows(cr.data);\r\n    } catch {\r\n      message.error('Không tải được thống kê (kiểm tra server)');\r\n    } finally {\r\n      setLoading(false);\r\n    }\r\n  };\r\n\r\n  const openMovieDetail = async (row: MovieAgg) => {\r\n    setSelectedCinemaId(null);\r\n    setDrawerTitle(`${row.movieTitle}`);\r\n    setDrawerOpen(true);\r\n    const res = await api.get<ShowAgg[]>(\r\n      `/stats/movie/${row.movieId}/showtimes?from=${encodeURIComponent(fromIso)}&to=${encodeURIComponent(toIso)}`,\r\n    );\r\n    setShowRows(res.data);\r\n  };\r\n\r\n  const openCinemaDetail = async (row: CinemaAgg) => {\r\n    setSelectedCinemaId(row.cinemaId);\r\n    setDrawerTitle(`${row.cinemaName}`);\r\n    setDrawerOpen(true);\r\n    const res = await api.get<ShowAgg[]>(\r\n      `/stats/cinema/${row.cinemaId}/showtimes?from=${encodeURIComponent(fromIso)}&to=${encodeURIComponent(toIso)}`,\r\n    );\r\n    setShowRows(res.data);\r\n  };\r\n\r\n  const openInvoices = async (st: ShowAgg) => {\r\n    setInvTitle(dayjs(st.startAt).format('DD/MM/YYYY HH:mm'));\r\n    const res = await api.get<InvRow[]>(`/stats/showtime/${st.showtimeId}/invoices`);\r\n    setInvRows(res.data);\r\n    setInvOpen(true);\r\n  };\r\n\r\n  const movieColumns = [\r\n    { title: 'Mã', dataIndex: 'movieId', width: 80 },\r\n    { title: 'Tên phim', dataIndex: 'movieTitle' },\r\n    { title: 'Tổng vé', dataIndex: 'tickets', width: 100 },\r\n    {\r\n      title: 'Doanh thu',\r\n      dataIndex: 'revenue',\r\n      render: (v: number) => `${v.toLocaleString('vi-VN')} ₫`,\r\n      sorter: (a: MovieAgg, b: MovieAgg) => a.revenue - b.revenue,\r\n      defaultSortOrder: 'descend' as const,\r\n    },\r\n  ];\r\n\r\n  const cinemaColumns = [\r\n    { title: 'Mã', dataIndex: 'cinemaCode', width: 100 },\r\n    { title: 'Rạp', dataIndex: 'cinemaName' },\r\n    { title: 'Tổng vé', dataIndex: 'tickets', width: 100 },\r\n    {\r\n      title: 'Doanh thu',\r\n      dataIndex: 'revenue',\r\n      render: (v: number) => `${v.toLocaleString('vi-VN')} ₫`,\r\n      sorter: (a: CinemaAgg, b: CinemaAgg) => a.revenue - b.revenue,\r\n      defaultSortOrder: 'descend' as const,\r\n    },\r\n  ];\r\n\r\n  return (\r\n    <Space direction=\"vertical\" size=\"large\" style={{ width: '100%' }}>\r\n      <Typography.Title level={4} style={{ marginTop: 0 }}>\r\n        Thống kê doanh thu\r\n      </Typography.Title>\r\n\r\n      <Space wrap align=\"center\">\r\n        <DatePicker.RangePicker showTime value={range} onChange={(v) => v && setRange(v as [Dayjs, Dayjs])} />\r\n        <Button type=\"primary\" onClick={load} loading={loading}>\r\n          Xem thống kê\r\n        </Button>\r\n      </Space>\r\n\r\n      <Tabs\r\n        activeKey={tab}\r\n        onChange={(k) => setTab(k as 'movie' | 'cinema')}\r\n        items={[\r\n          {\r\n            key: 'movie',\r\n            label: 'Theo phim',\r\n            children: (\r\n              <Table\r\n                rowKey=\"movieId\"\r\n                loading={loading}\r\n                dataSource={movieRows}\r\n                columns={movieColumns}\r\n                onRow={(record) => ({\r\n                  onClick: () => openMovieDetail(record),\r\n                })}\r\n              />\r\n            ),\r\n          },\r\n          {\r\n            key: 'cinema',\r\n            label: 'Theo rạp',\r\n            children: (\r\n              <Table\r\n                rowKey=\"cinemaId\"\r\n                loading={loading}\r\n                dataSource={cinemaRows}\r\n                columns={cinemaColumns}\r\n                onRow={(record) => ({\r\n                  onClick: () => openCinemaDetail(record),\r\n                })}\r\n              />\r\n            ),\r\n          },\r\n        ]}\r\n      />\r\n\r\n      <Drawer\r\n        width={640}\r\n        title={`Chi tiết — ${drawerTitle}`}\r\n        open={drawerOpen}\r\n        onClose={() => setDrawerOpen(false)}\r\n      >\r\n        <Typography.Text type=\"secondary\">\r\n          {selectedCinemaId\r\n            ? 'Theo suất chiếu tại rạp (cũ → mới)'\r\n            : 'Theo suất chiếu của phim (cũ → mới)'}\r\n        </Typography.Text>\r\n        <Table\r\n          style={{ marginTop: 12 }}\r\n          rowKey=\"showtimeId\"\r\n          dataSource={showRows}\r\n          pagination={false}\r\n          onRow={(record) => ({\r\n            onClick: () => openInvoices(record),\r\n          })}\r\n          columns={\r\n            selectedCinemaId\r\n              ? [\r\n                  {\r\n                    title: 'Suất chiếu',\r\n                    dataIndex: 'startAt',\r\n                    render: (v: string) => dayjs(v).format('DD/MM/YYYY HH:mm'),\r\n                  },\r\n                  { title: 'Phim', dataIndex: 'movieTitle' },\r\n                  { title: 'Vé bán', dataIndex: 'tickets', width: 90 },\r\n                  {\r\n                    title: 'Thu',\r\n                    dataIndex: 'revenue',\r\n                    render: (v: number) => `${v.toLocaleString('vi-VN')} ₫`,\r\n                  },\r\n                ]\r\n              : [\r\n                  {\r\n                    title: 'Suất chiếu',\r\n                    dataIndex: 'startAt',\r\n                    render: (v: string) => dayjs(v).format('DD/MM/YYYY HH:mm'),\r\n                  },\r\n                  { title: 'Vé bán', dataIndex: 'tickets', width: 90 },\r\n                  {\r\n                    title: 'Thu',\r\n                    dataIndex: 'revenue',\r\n                    render: (v: number) => `${v.toLocaleString('vi-VN')} ₫`,\r\n                  },\r\n                ]\r\n          }\r\n        />\r\n      </Drawer>\r\n\r\n      <Drawer\r\n        width={520}\r\n        title={`Hóa đơn — ${invTitle}`}\r\n        open={invOpen}\r\n        onClose={() => setInvOpen(false)}\r\n      >\r\n        <Table\r\n          rowKey=\"id\"\r\n          size=\"small\"\r\n          dataSource={invRows}\r\n          columns={[\r\n            { title: 'Mã HĐ', dataIndex: 'id', width: 140 },\r\n            { title: 'Khách', dataIndex: 'customerName', ellipsis: true },\r\n            { title: 'Vé', dataIndex: 'ticketCount', width: 60 },\r\n            {\r\n              title: 'Tiền vé (HĐ)',\r\n              dataIndex: 'ticketTotal',\r\n              render: (v: number) => `${v.toLocaleString('vi-VN')} ₫`,\r\n            },\r\n            {\r\n              title: 'Thanh toán',\r\n              dataIndex: 'paidAt',\r\n              render: (v: string) => dayjs(v).format('DD/MM/YYYY HH:mm:ss'),\r\n            },\r\n          ]}\r\n        />\r\n      </Drawer>\r\n    </Space>\r\n  );\r\n}\r\n",
+      "__isJSFile": true,
+      "__absFile": "G:/cinema-management/src/pages/RevenueStats.tsx"
+    },
+    "11": {
+      "path": "/admin/cinemas",
+      "name": "Quản lý rạp",
+      "file": "@/pages/AdminCinemas.tsx",
+      "parentId": "5",
+      "id": "11",
+      "absPath": "/admin/cinemas",
+      "__content": "import { useEffect, useState } from 'react';\r\nimport { Button, Form, Input, Modal, Popconfirm, Space, Table, Typography, message } from 'antd';\r\nimport { useAppDispatch, useAppSelector } from '@/hooks';\r\nimport { fetchAll } from '@/store/slices/cinemaSlice';\r\nimport type { Cinema } from '@/store/slices/cinemaSlice';\r\nimport api from '@/services/api';\r\n\r\nexport default function AdminCinemasPage() {\r\n  const dispatch = useAppDispatch();\r\n  const { cinemas, loading } = useAppSelector((s) => s.cinema);\r\n  const user = useAppSelector((s) => s.auth.user);\r\n  const [modalOpen, setModalOpen] = useState(false);\r\n  const [editing, setEditing] = useState<Cinema | null>(null);\r\n  const [form] = Form.useForm();\r\n\r\n  useEffect(() => {\r\n    dispatch(fetchAll());\r\n  }, [dispatch]);\r\n\r\n  useEffect(() => {\r\n    if (user && user.role !== 'admin') {\r\n      message.warning('Bạn không có quyền truy cập trang này');\r\n      window.history.back();\r\n    }\r\n  }, [user]);\r\n\r\n  const openCreate = () => {\r\n    setEditing(null);\r\n    form.resetFields();\r\n    setModalOpen(true);\r\n  };\r\n\r\n  const openEdit = (row: Cinema) => {\r\n    setEditing(row);\r\n    form.setFieldsValue(row);\r\n    setModalOpen(true);\r\n  };\r\n\r\n  const onSave = async () => {\r\n    const v = await form.validateFields();\r\n    try {\r\n      if (editing) {\r\n        await api.put(`/cinemas/${editing.id}`, v);\r\n        message.success('Đã cập nhật rạp');\r\n      } else {\r\n        await api.post('/cinemas', v);\r\n        message.success('Đã thêm rạp');\r\n      }\r\n      setModalOpen(false);\r\n      dispatch(fetchAll());\r\n    } catch (e: unknown) {\r\n      const ax = e as { response?: { data?: { error?: string }; status?: number } };\r\n      message.error(ax.response?.data?.error || 'Lỗi lưu dữ liệu');\r\n    }\r\n  };\r\n\r\n  const onDelete = async (id: string) => {\r\n    try {\r\n      await api.delete(`/cinemas/${id}`);\r\n      message.success('Đã xóa');\r\n      dispatch(fetchAll());\r\n    } catch (e: unknown) {\r\n      const ax = e as { response?: { data?: { error?: string } } };\r\n      message.error(ax.response?.data?.error || 'Không xóa được');\r\n    }\r\n  };\r\n\r\n  if (user?.role !== 'admin') return null;\r\n\r\n  return (\r\n    <Space direction=\"vertical\" size=\"middle\" style={{ width: '100%' }}>\r\n      <Space align=\"baseline\" style={{ justifyContent: 'space-between', width: '100%' }}>\r\n        <Typography.Title level={4} style={{ margin: 0 }}>\r\n          Quản lý rạp chiếu\r\n        </Typography.Title>\r\n        <Button type=\"primary\" onClick={openCreate}>\r\n          Thêm rạp\r\n        </Button>\r\n      </Space>\r\n      <Table<Cinema>\r\n        rowKey=\"id\"\r\n        loading={loading}\r\n        dataSource={cinemas}\r\n        pagination={{ pageSize: 8 }}\r\n        columns={[\r\n          { title: 'Mã', dataIndex: 'code', width: 120 },\r\n          { title: 'Tên rạp', dataIndex: 'name' },\r\n          { title: 'Địa chỉ', dataIndex: 'address', ellipsis: true },\r\n          {\r\n            title: '',\r\n            key: 'act',\r\n            width: 160,\r\n            render: (_, row) => (\r\n              <Space>\r\n                <Button type=\"link\" size=\"small\" onClick={() => openEdit(row)}>\r\n                  Sửa\r\n                </Button>\r\n                <Popconfirm title=\"Xóa rạp này?\" onConfirm={() => onDelete(row.id)}>\r\n                  <Button type=\"link\" size=\"small\" danger>\r\n                    Xóa\r\n                  </Button>\r\n                </Popconfirm>\r\n              </Space>\r\n            ),\r\n          },\r\n        ]}\r\n      />\r\n      <Modal\r\n        title={editing ? 'Sửa rạp' : 'Thêm rạp'}\r\n        open={modalOpen}\r\n        onCancel={() => setModalOpen(false)}\r\n        onOk={onSave}\r\n        destroyOnClose\r\n      >\r\n        <Form form={form} layout=\"vertical\" preserve={false}>\r\n          <Form.Item name=\"code\" label=\"Mã rạp\" rules={[{ required: true }]}>\r\n            <Input />\r\n          </Form.Item>\r\n          <Form.Item name=\"name\" label=\"Tên rạp\" rules={[{ required: true }]}>\r\n            <Input />\r\n          </Form.Item>\r\n          <Form.Item name=\"address\" label=\"Địa chỉ\">\r\n            <Input.TextArea rows={2} />\r\n          </Form.Item>\r\n          <Form.Item name=\"intro\" label=\"Giới thiệu\">\r\n            <Input.TextArea rows={3} />\r\n          </Form.Item>\r\n        </Form>\r\n      </Modal>\r\n    </Space>\r\n  );\r\n}\r\n",
+      "__isJSFile": true,
+      "__absFile": "G:/cinema-management/src/pages/AdminCinemas.tsx"
+    },
+    "12": {
+      "path": "/admin/movies",
+      "name": "Quản lý phim",
+      "file": "@/pages/AdminMovies.tsx",
+      "parentId": "5",
+      "id": "12",
+      "absPath": "/admin/movies",
+      "__content": "import { useEffect, useState } from 'react';\r\nimport { Button, Form, Input, InputNumber, Modal, Popconfirm, Space, Table, Typography, message } from 'antd';\r\nimport { useAppDispatch, useAppSelector } from '@/hooks';\r\nimport { fetchAll } from '@/store/slices/cinemaSlice';\r\nimport type { Movie } from '@/store/slices/cinemaSlice';\r\nimport api from '@/services/api';\r\n\r\nexport default function AdminMoviesPage() {\r\n  const dispatch = useAppDispatch();\r\n  const { movies, loading } = useAppSelector((s) => s.cinema);\r\n  const user = useAppSelector((s) => s.auth.user);\r\n  const [modalOpen, setModalOpen] = useState(false);\r\n  const [editing, setEditing] = useState<Movie | null>(null);\r\n  const [form] = Form.useForm();\r\n\r\n  useEffect(() => {\r\n    dispatch(fetchAll());\r\n  }, [dispatch]);\r\n\r\n  useEffect(() => {\r\n    if (user && user.role !== 'admin') {\r\n      message.warning('Bạn không có quyền truy cập trang này');\r\n      window.history.back();\r\n    }\r\n  }, [user]);\r\n\r\n  const openCreate = () => {\r\n    setEditing(null);\r\n    form.resetFields();\r\n    form.setFieldsValue({ year: new Date().getFullYear(), durationMinutes: 120 });\r\n    setModalOpen(true);\r\n  };\r\n\r\n  const openEdit = (row: Movie) => {\r\n    setEditing(row);\r\n    form.setFieldsValue(row);\r\n    setModalOpen(true);\r\n  };\r\n\r\n  const onSave = async () => {\r\n    const v = await form.validateFields();\r\n    try {\r\n      if (editing) {\r\n        await api.put(`/movies/${editing.id}`, v);\r\n        message.success('Đã cập nhật phim');\r\n      } else {\r\n        await api.post('/movies', v);\r\n        message.success('Đã thêm phim');\r\n      }\r\n      setModalOpen(false);\r\n      dispatch(fetchAll());\r\n    } catch (e: unknown) {\r\n      const ax = e as { response?: { data?: { error?: string } } };\r\n      message.error(ax.response?.data?.error || 'Lỗi lưu dữ liệu');\r\n    }\r\n  };\r\n\r\n  const onDelete = async (id: string) => {\r\n    try {\r\n      await api.delete(`/movies/${id}`);\r\n      message.success('Đã xóa');\r\n      dispatch(fetchAll());\r\n    } catch (e: unknown) {\r\n      const ax = e as { response?: { data?: { error?: string } } };\r\n      message.error(ax.response?.data?.error || 'Không xóa được');\r\n    }\r\n  };\r\n\r\n  if (user?.role !== 'admin') return null;\r\n\r\n  return (\r\n    <Space direction=\"vertical\" size=\"middle\" style={{ width: '100%' }}>\r\n      <Space align=\"baseline\" style={{ justifyContent: 'space-between', width: '100%' }}>\r\n        <Typography.Title level={4} style={{ margin: 0 }}>\r\n          Quản lý phim\r\n        </Typography.Title>\r\n        <Button type=\"primary\" onClick={openCreate}>\r\n          Thêm phim\r\n        </Button>\r\n      </Space>\r\n      <Table<Movie>\r\n        rowKey=\"id\"\r\n        loading={loading}\r\n        dataSource={movies}\r\n        pagination={{ pageSize: 8 }}\r\n        columns={[\r\n          { title: 'ID', dataIndex: 'id', width: 140, ellipsis: true },\r\n          { title: 'Tên phim', dataIndex: 'title' },\r\n          { title: 'Thể loại', dataIndex: 'genre', width: 160, ellipsis: true },\r\n          { title: 'Năm', dataIndex: 'year', width: 72 },\r\n          { title: 'Phút', dataIndex: 'durationMinutes', width: 72 },\r\n          {\r\n            title: '',\r\n            key: 'act',\r\n            width: 160,\r\n            render: (_, row) => (\r\n              <Space>\r\n                <Button type=\"link\" size=\"small\" onClick={() => openEdit(row)}>\r\n                  Sửa\r\n                </Button>\r\n                <Popconfirm title=\"Xóa phim này?\" onConfirm={() => onDelete(row.id)}>\r\n                  <Button type=\"link\" size=\"small\" danger>\r\n                    Xóa\r\n                  </Button>\r\n                </Popconfirm>\r\n              </Space>\r\n            ),\r\n          },\r\n        ]}\r\n      />\r\n      <Modal\r\n        title={editing ? 'Sửa phim' : 'Thêm phim'}\r\n        open={modalOpen}\r\n        onCancel={() => setModalOpen(false)}\r\n        onOk={onSave}\r\n        width={560}\r\n        destroyOnClose\r\n      >\r\n        <Form form={form} layout=\"vertical\" preserve={false}>\r\n          <Form.Item name=\"title\" label=\"Tên phim\" rules={[{ required: true }]}>\r\n            <Input />\r\n          </Form.Item>\r\n          <Form.Item name=\"genre\" label=\"Thể loại\">\r\n            <Input />\r\n          </Form.Item>\r\n          <Form.Item name=\"year\" label=\"Năm sản xuất\">\r\n            <InputNumber min={1900} max={2100} style={{ width: '100%' }} />\r\n          </Form.Item>\r\n          <Form.Item name=\"durationMinutes\" label=\"Thời lượng (phút)\">\r\n            <InputNumber min={30} max={400} style={{ width: '100%' }} />\r\n          </Form.Item>\r\n          <Form.Item name=\"description\" label=\"Mô tả\">\r\n            <Input.TextArea rows={4} />\r\n          </Form.Item>\r\n        </Form>\r\n      </Modal>\r\n    </Space>\r\n  );\r\n}\r\n",
+      "__isJSFile": true,
+      "__absFile": "G:/cinema-management/src/pages/AdminMovies.tsx"
+    }
+  },
+  "apiRoutes": {},
+  "hasSrcDir": true,
+  "npmClient": "npm",
+  "umi": {
+    "version": "4.6.53",
+    "name": "Umi",
+    "importSource": "umi",
+    "cliName": "umi"
+  },
+  "bundleStatus": {
+    "done": false
+  },
+  "mfsuBundleStatus": {
+    "done": false
+  },
+  "react": {
+    "version": "18.3.1",
+    "path": "G:\\cinema-management\\node_modules\\react"
+  },
+  "react-dom": {
+    "version": "18.3.1",
+    "path": "G:\\cinema-management\\node_modules\\react-dom"
+  },
+  "appJS": {
+    "path": "G:\\cinema-management\\src\\app.tsx",
+    "exports": [
+      "rootContainer"
+    ]
+  },
+  "locale": "en-US",
+  "globalCSS": [
+    "G:\\cinema-management\\src\\global.css"
+  ],
+  "globalJS": [],
+  "overridesCSS": [],
+  "bundler": "webpack",
+  "framework": "react",
+  "typescript": {
+    "tsVersion": "5.9.3",
+    "tslibVersion": "2.8.1"
+  },
+  "faviconFiles": [],
+  "antd": {
+    "pkgPath": "G:\\cinema-management\\node_modules\\antd",
+    "version": "5.29.3"
+  }
+}

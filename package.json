@@ -1,0 +1,38 @@
+{
+  "name": "cinema-management",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:client": "node ./node_modules/umi/bin/umi.js dev --port 8000",
+    "dev:server": "node server/index.js",
+    "build": "node ./node_modules/umi/bin/umi.js build",
+    "postinstall": "node ./node_modules/umi/bin/umi.js setup",
+    "setup": "node ./node_modules/umi/bin/umi.js setup",
+    "start": "npm run dev"
+  },
+  "dependencies": {
+    "@umijs/plugins": "^4.4.4",
+    "@ant-design/icons": "^5.5.1",
+    "@reduxjs/toolkit": "^2.5.0",
+    "antd": "^5.22.5",
+    "axios": "^1.7.9",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "cors": "^2.8.5",
+    "dayjs": "^1.11.13",
+    "express": "^4.21.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-redux": "^9.2.0",
+    "umi": "^4.4.4"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "concurrently": "^9.1.0",
+    "typescript": "^5.7.2",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/jsonwebtoken": "^9.0.7"
+  }
+}
